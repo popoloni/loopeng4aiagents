@@ -35,6 +35,7 @@ and installation links.
 | Location | Purpose |
 | --- | --- |
 | [loopeng/](loopeng/) | Canonical Python implementation, organized by domain; run `python -m loopeng` |
+| [3-loop/](3-loop/README.md) | Generic three-loop controller (v2) for your own projects: spec, hidden tests and a charter in, governed agent build out; [step-by-step guide](3-loop/GUIDE.md) |
 | [examples/](examples/) | Editable scenarios, task inputs, prompts and governance worksheets |
 | [tests/](tests/) and [scripts/](scripts/) | Focused tests and the offline integration gate |
 | [docs/](docs/README.md) | Guides, chapter explanations, reference maps and validation evidence |
@@ -45,6 +46,29 @@ The book's working title was *Non-Deterministic Loop Engineering*. Historical
 asset names and figure folders retain that convention; the [asset map](docs/reference/assets.md)
 explains their chapter mapping. Numbered listings include pseudocode, shell
 fragments, JSON and excerpts: read them alongside the book, not as one application.
+
+## Run the three loops on your own project
+
+[3-loop/](3-loop/README.md) generalizes the controller validated in the article
+[*The Three Loops, Tested*](https://popoloni.github.io/articles/read/three-loops-tested/). In that controller:
+
+- **L1:** a headless coding agent builds your software milestone by milestone.
+- **L2:** the controller holds the agent to hidden tests. It retries with actionable feedback, keeps the best
+  verified state and escalates when progress stalls.
+- **L3:** a memory curated between milestones, checked against the spec, makes later work cheaper.
+
+It is driven by one configuration file and works with any test runner that writes JUnit XML. A worked example
+is included, and the [guide](3-loop/GUIDE.md) walks through applying it to a project step by step:
+
+```bash
+cd 3-loop
+python3 -B -m unittest discover -s tests -v                          # offline, no model calls
+python3 -m threeloop check --config examples/wordfreq/threeloop.json
+python3 -m threeloop run --config examples/wordfreq/threeloop.json --run ~/threeloop-runs/wordfreq-1
+```
+
+The run needs the Claude Code CLI and costs a few cents with Haiku. Observed results are in
+[3-loop/VALIDATION.md](3-loop/VALIDATION.md).
 
 ## Check the companion
 
