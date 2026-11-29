@@ -44,9 +44,16 @@ python3 -m threeloop run --config examples/wordfreq/threeloop.json --run ~/three
 python3 -m threeloop status --run ~/threeloop-runs/wordfreq-1
 ```
 
-The worked example, [`examples/wordfreq/`](examples/wordfreq/), is a small Python package and command line
-for counting words, specified in three milestones with 15 hidden tests. Command 3 was run before publication;
-the observed result is in [VALIDATION.md](VALIDATION.md).
+There are two worked examples:
+
+- **[`examples/wordfreq/`](examples/wordfreq/)** is a small Python package and command line for counting
+  words: three milestones and 15 hidden tests. It is cheap and quick. Command 3 was run before publication,
+  and the observed result is in [VALIDATION.md](VALIDATION.md).
+- **[`examples/example_spark_run/`](examples/example_spark_run/README.md)** builds SPARK RUN, the game
+  behind the article, from an empty folder to the complete game: the classic 2D maze, the 3D view and the
+  endless mode OVERFLOW, playable by keyboard and on a phone. In its last milestone the agent playtests the game
+  it built on a simulated desktop and phone. 21 milestones and 174 hidden Playwright tests, extending the
+  article's spec; it needs Node.js and Playwright.
 
 To start your own project:
 
@@ -85,7 +92,10 @@ connect your test runner, check, rehearse for free with a scripted executor, run
 - **Spec protection.** The spec is copied into the workspace. If an attempt edits it, the copy is put back and
   the event is logged.
 - **Frozen inputs.** The spec, the tests and the charter are hashed when a run starts, and a run refuses to
-  resume if any of them changed.
+  resume if any of them changed. The one exception is a human decision: `threeloop amend --reason "…"` accepts the
+  change for a stopped run and writes the old and new hashes, the reason and who approved it into the governance
+  log. Accepted milestones stay accepted and are re-tested at every later verification; new milestones are built
+  when the run resumes.
 - **Budget.** The controller stops before an agent call the run budget cannot cover.
 - **Audit trail.** Every decision goes into hash-chained logs: `governance.jsonl` and one `trace.jsonl` per
   milestone. Tool calls that touch paths outside the workspace are flagged in the trace.
@@ -98,7 +108,7 @@ accidental edits; it does not authenticate anyone.
 ## Files
 
 ```
-threeloop/            the controller (python3 -m threeloop init | check | run | status)
+threeloop/            the controller (python3 -m threeloop init | check | run | amend | status)
   config.py           threeloop.json: defaults, validation, frozen hashes
   spec.py             milestones and criteria from the spec
   verify.py           runs the hidden tests on a throwaway copy; JUnit XML or JSON reports
@@ -110,6 +120,7 @@ threeloop/            the controller (python3 -m threeloop init | check | run | 
   runner.py           a run: milestones in order, dreaming in between, final verification
   feedback.py         lint for failure messages and for assertions without messages
 examples/wordfreq/    worked example: spec, charter, hidden tests, seed
+examples/example_spark_run/   the complete SPARK RUN game, M1 → M21: spec, 174 Playwright tests, charter, two observed runs
 tests/                offline tests (scripted agent, fake claude for dreams and checks)
 GUIDE.md              step-by-step guide for your own project
 VALIDATION.md         observed run with Haiku, with commands, versions and costs
@@ -118,11 +129,12 @@ VALIDATION.md         observed run with Haiku, with commands, versions and costs
 ## Limits
 
 This controller generalizes a design that was validated on one project, with one model and small samples:
-- Loop 2 took first-try success from 82% to 97% over 180 milestones.
+- Loop 2 took first-try success from 81% to 97% over 174 milestones built by Haiku.
 - Memory halved the cost of real work.
 - v2 completed 3 of 3 long runs.
 
-The worked example here adds one more small project. Treat both as a direction to test on your own work, not
-as a benchmark. The article's
+The two examples add a small Python project and two complete builds of SPARK RUN by Haiku alone: the article's
+spec (165 of 165 tests, $2.30) and the example's extended spec with the agent's own playtest (174 of 174, $3.03).
+Treat all of it as a direction to test on your own work, not as a benchmark. The article's
 ["What this does not prove"](https://popoloni.github.io/articles/read/three-loops-tested/) section lists the
 limits in detail.

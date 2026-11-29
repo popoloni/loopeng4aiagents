@@ -1,0 +1,40 @@
+{
+  "_note": "SPARK RUN from scratch: all 21 milestones (classic game, 3D view, OVERFLOW, the agent's own playtest), starting from an empty workspace.",
+  "project": "spark-run",
+  "context": "SPARK RUN, an original browser arcade maze game in vanilla JavaScript (2D canvas, a 3D view and the endless mode OVERFLOW)",
+  "spec": "spec/SPEC.md",
+  "spec_extra": ["spec/maze.txt", "spec/chunks.json"],
+  "seed": null,
+  "verify": {
+    "tests": "acceptance",
+    "command": ["node", "{tests}/run.mjs", "--game", "{workspace}", "--milestones", "{milestones}", "--out", "{report}"],
+    "report": "json",
+    "timeout_s": 2400
+  },
+  "agent": {
+    "model": "haiku",
+    "tools": "Read,Write,Edit,Glob,Grep,Bash",
+    "allowed_bash": ["Bash(node:*)", "Bash(ls:*)", "Bash(mkdir:*)"],
+    "per_call_budget_usd": 1.0,
+    "per_call_timeout_s": 2400,
+    "rules": [
+      "Deliverable files: index.html, css/style.css and js/*.js (vanilla JavaScript, classic scripts, no external resources; the game must work when index.html is opened from file://), and from M21 the playtest/ folder of SPEC section 15. Keep scratch files out of css/, js/ and playtest/.",
+      "You may run `node` for your own checks; Playwright with Chromium is available through require('playwright').",
+      "To reproduce a failure, write a small node + Playwright script that opens index.html?test=1 and drives window.SparkRun (its debug functions and step()), as SPEC.md section 6 describes.",
+      "Run one simple command per Bash call; write scripts with the Write tool, then run them with node."
+    ]
+  },
+  "budget": {"total_usd": 15.0, "max_attempts_per_milestone": 4},
+  "progress": {"repeat_limit": 2, "plateau_limit": 2, "strategy_switches": 1},
+  "memory": {
+    "enabled": true,
+    "model": "haiku",
+    "dream_budget_usd": 1.5,
+    "max_store_chars": 50000,
+    "target_store_chars": 10000,
+    "max_store_files": 8,
+    "spec_check": true,
+    "check_budget_usd": 0.5,
+    "instructions": "Focus on lessons that would let a coding agent implement the NEXT milestones of this same spec in this same codebase with fewer failed attempts: where things live in the code (files, functions, hook wiring), mistakes that made the verifier fail and how they were fixed, spec details that were easy to misread, and self-checks that caught problems. Ignore one-off chatter and anything specific to a single criterion that will not recur. Keep every entry short, general and actionable."
+  }
+}

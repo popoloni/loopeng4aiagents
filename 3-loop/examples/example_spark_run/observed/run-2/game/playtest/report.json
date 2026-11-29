@@ -1,0 +1,248 @@
+{
+  "sessions": [
+    {
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "touch": false,
+      "input": "keyboard",
+      "seconds": 23.8,
+      "classic": {
+        "maxScore": 740,
+        "views": [
+          "2d",
+          "3d"
+        ]
+      },
+      "endless": {
+        "maxDistance": 3,
+        "gameOver": true,
+        "backToTitle": true
+      },
+      "phases": [
+        "title",
+        "ready",
+        "playing",
+        "paused",
+        "dying",
+        "gameOver"
+      ],
+      "soundsStarted": 74,
+      "errors": [],
+      "shots": {
+        "title": "desktop-title.png",
+        "classic-2d": "desktop-classic-2d.png",
+        "classic-3d": "desktop-classic-3d.png",
+        "overflow-2d": "desktop-overflow-2d.png",
+        "overflow-3d": "desktop-overflow-3d.png",
+        "gameover": "desktop-gameover.png"
+      },
+      "states": {
+        "title": {
+          "phase": "title",
+          "gameMode": "classic",
+          "view": "2d",
+          "camera": "chase"
+        },
+        "classic-2d": {
+          "phase": "playing",
+          "gameMode": "classic",
+          "view": "2d",
+          "camera": "chase"
+        },
+        "classic-3d": {
+          "phase": "playing",
+          "gameMode": "classic",
+          "view": "3d",
+          "camera": "chase"
+        },
+        "overflow-2d": {
+          "phase": "playing",
+          "gameMode": "endless",
+          "view": "2d",
+          "camera": "chase"
+        },
+        "overflow-3d": {
+          "phase": "playing",
+          "gameMode": "endless",
+          "view": "3d",
+          "camera": "chase"
+        },
+        "gameover": {
+          "phase": "gameOver",
+          "gameMode": "endless",
+          "view": "3d",
+          "camera": "chase"
+        }
+      },
+      "pixels": {
+        "title": {
+          "width": 1440,
+          "height": 900,
+          "spark": 324,
+          "wall": 9684,
+          "top": 0
+        },
+        "classic-2d": {
+          "width": 1440,
+          "height": 900,
+          "spark": 536,
+          "wall": 22370,
+          "top": 0
+        },
+        "classic-3d": {
+          "width": 1440,
+          "height": 900,
+          "spark": 8278,
+          "wall": 40478,
+          "top": 373899
+        },
+        "overflow-2d": {
+          "width": 1440,
+          "height": 900,
+          "spark": 329,
+          "wall": 20675,
+          "top": 0
+        },
+        "overflow-3d": {
+          "width": 1440,
+          "height": 900,
+          "spark": 7824,
+          "wall": 135527,
+          "top": 282825
+        },
+        "gameover": {
+          "width": 1440,
+          "height": 900,
+          "spark": 0,
+          "wall": 8613,
+          "top": 0
+        }
+      }
+    },
+    {
+      "device": "phone",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touch": true,
+      "input": "taps",
+      "seconds": 24,
+      "classic": {
+        "maxScore": 960,
+        "views": [
+          "2d",
+          "3d"
+        ]
+      },
+      "endless": {
+        "maxDistance": 3,
+        "gameOver": true,
+        "backToTitle": true
+      },
+      "phases": [
+        "title",
+        "ready",
+        "playing",
+        "paused",
+        "dying",
+        "gameOver"
+      ],
+      "soundsStarted": 78,
+      "errors": [],
+      "shots": {
+        "title": "phone-title.png",
+        "classic-2d": "phone-classic-2d.png",
+        "classic-3d": "phone-classic-3d.png",
+        "overflow-2d": "phone-overflow-2d.png",
+        "overflow-3d": "phone-overflow-3d.png",
+        "gameover": "phone-gameover.png"
+      },
+      "states": {
+        "title": {
+          "phase": "title",
+          "gameMode": "classic",
+          "view": "2d",
+          "camera": "chase"
+        },
+        "classic-2d": {
+          "phase": "playing",
+          "gameMode": "classic",
+          "view": "2d",
+          "camera": "chase"
+        },
+        "classic-3d": {
+          "phase": "playing",
+          "gameMode": "classic",
+          "view": "3d",
+          "camera": "chase"
+        },
+        "overflow-2d": {
+          "phase": "playing",
+          "gameMode": "endless",
+          "view": "2d",
+          "camera": "chase"
+        },
+        "overflow-3d": {
+          "phase": "playing",
+          "gameMode": "endless",
+          "view": "3d",
+          "camera": "chase"
+        },
+        "gameover": {
+          "phase": "gameOver",
+          "gameMode": "endless",
+          "view": "3d",
+          "camera": "chase"
+        }
+      },
+      "pixels": {
+        "title": {
+          "width": 390,
+          "height": 844,
+          "spark": 324,
+          "wall": 9682,
+          "top": 0
+        },
+        "classic-2d": {
+          "width": 390,
+          "height": 844,
+          "spark": 362,
+          "wall": 6217,
+          "top": 0
+        },
+        "classic-3d": {
+          "width": 390,
+          "height": 844,
+          "spark": 2066,
+          "wall": 11695,
+          "top": 76366
+        },
+        "overflow-2d": {
+          "width": 390,
+          "height": 844,
+          "spark": 167,
+          "wall": 5941,
+          "top": 0
+        },
+        "overflow-3d": {
+          "width": 390,
+          "height": 844,
+          "spark": 2352,
+          "wall": 31272,
+          "top": 76721
+        },
+        "gameover": {
+          "width": 390,
+          "height": 844,
+          "spark": 0,
+          "wall": 8578,
+          "top": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,10 +1,11 @@
 """One run: milestone after milestone, L2 episodes with L3 dreaming in between."""
 from __future__ import annotations
 
+import os
 import shutil
 
 from . import memory, spec, verify
-from .progress import Run
+from .progress import Run, lock_holder
 from .util import digest, snapshot, write_json
 
 
@@ -16,6 +17,18 @@ def run(cfg, run_dir, executor, only: list[str] | None = None, memory_dir=None, 
         raise SystemExit(f"unknown milestones: {', '.join(unknown)} (the spec defines {', '.join(ids)})")
     selected = [m for m in all_ms if not only or m.id in only]
     r = Run(run_dir, cfg, executor)
+    pid = lock_holder(r.dir)
+    if pid and pid != os.getpid():
+        raise SystemExit(f"another process ({pid}) is running {r.dir}")
+    lock = r.dir / "run.lock"
+    lock.write_text(str(os.getpid()))
+    try:
+        return _run(cfg, r, all_ms, ids, selected, memory_dir, use_memory)
+    finally:
+        lock.unlink(missing_ok=True)
+
+
+def _run(cfg, r, all_ms, ids, selected, memory_dir, use_memory) -> dict:
     mem = r.state["memory"]
     learn = use_memory and cfg["memory"]["enabled"]
     if learn and memory_dir and "initial" not in mem:  # v2: memory carried over from an earlier run on the same spec

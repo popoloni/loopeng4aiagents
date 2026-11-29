@@ -251,7 +251,23 @@ first. Look for the cause around the agent:
 4. **Never weaken a test to get a pass.** If the test is wrong, fix it and record why.
 
 Changing the spec, the tests or the charter changes their hashes, so the run refuses to resume. That is
-deliberate. Start a new run and carry the memory over:
+deliberate: nobody, including you, can move the goalposts of a run without it showing. You then have two ways on.
+
+**Amend the run.** Use this when you, the owner of the spec, decide the change, for example a rewritten failure
+message, a corrected criterion or a new milestone:
+
+```sh
+python3 -m threeloop amend --config ~/my-project-loop/threeloop.json --run ~/threeloop-runs/first \
+  --reason "AC-4.2's message now names the field it reads" --by "your name"
+python3 -m threeloop run --config ~/my-project-loop/threeloop.json --run ~/threeloop-runs/first
+```
+
+`amend` refuses a run that is still in progress, and an amended spec that drops a milestone the run has already
+accepted. It writes a `spec_amended` event into `governance.jsonl` with the old and new hashes, the reason and the
+approver. Accepted milestones stay accepted, and every later verification re-runs their tests. An escalated
+milestone is reopened, and milestones the spec adds are built when the run resumes.
+
+**Or start a new run and carry the memory over**, when you want a clean record:
 
 ```sh
 python3 -m threeloop run --config ~/my-project-loop/threeloop.json --run ~/threeloop-runs/second \

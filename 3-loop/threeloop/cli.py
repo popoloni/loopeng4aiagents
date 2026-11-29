@@ -9,12 +9,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import shutil
 import sys
 import tempfile
 from pathlib import Path
 
-from . import config as config_mod, feedback, runner, spec, verify
+from . import config as config_mod, feedback, progress, runner, spec, verify
 from .executor import ClaudeExecutor, ScriptExecutor
 from .util import read_json, restore
 
@@ -87,7 +88,7 @@ def cmd_check(a) -> int:
         if cfg.seed:
             restore(cfg.seed, ws, cfg.ignore)
         try:
-            res = verify.run(cfg, ws, None, Path(t) / "verify.json")
+            res = verify.run(cfg, ws, [m.id for m in ms], Path(t) / "verify.json")
         except verify.VerifierError as e:
             print(f"FAIL verification command: {e}")
             return 1
@@ -142,6 +143,17 @@ def cmd_run(a) -> int:
     return 0 if summary["status"] == "completed" else 3
 
 
+def cmd_amend(a) -> int:
+    cfg = config_mod.load(a.config)
+    rec = progress.amend(cfg, Path(a.run), a.reason, a.by or os.environ.get("USER") or "operator")
+    if not rec["changed"]:
+        print("nothing to amend: the spec, the hidden tests and the charter are those the run started with")
+        return 0
+    print(json.dumps({k: rec[k] for k in ("amendment", "by", "reason", "changed", "accepted", "reopened", "to_build")}, indent=2))
+    print("Logged as spec_amended in governance.jsonl. Resume with the same run command.")
+    return 0
+
+
 def cmd_status(a) -> int:
     d = Path(a.run)
     if (d / "summary.json").exists():
@@ -174,6 +186,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--executor", default="claude", help="claude (default) or script:path/to/act.py for a dry run")
     p.add_argument("--budget", type=float, help="override budget.total_usd for this run")
     p.set_defaults(fn=cmd_run)
+    p = sub.add_parser("amend", help="a human approves a change to the spec, tests or charter of a stopped run")
+    p.add_argument("--config", required=True, help="the charter as amended")
+    p.add_argument("--run", required=True)
+    p.add_argument("--reason", required=True, help="why the frozen inputs change; it goes into the governance log")
+    p.add_argument("--by", help="who approves the change (default: $USER)")
+    p.set_defaults(fn=cmd_amend)
     p = sub.add_parser("status", help="summarise a run")
     p.add_argument("--run", required=True)
     p.set_defaults(fn=cmd_status)

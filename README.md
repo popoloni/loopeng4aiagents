@@ -57,8 +57,11 @@ fragments, JSON and excerpts: read them alongside the book, not as one applicati
   verified state and escalates when progress stalls.
 - **L3:** a memory curated between milestones, checked against the spec, makes later work cheaper.
 
-It is driven by one configuration file and works with any test runner that writes JUnit XML. A worked example
-is included, and the [guide](3-loop/GUIDE.md) walks through applying it to a project step by step:
+It is driven by one configuration file and works with any test runner that writes JUnit XML. There are two
+worked examples: a small Python package, and
+[the complete SPARK RUN game from the article](3-loop/examples/example_spark_run/README.md) (2D, 3D and the
+endless mode, on desktop and phone), built from an empty folder and then playtested by the agent that built it. The
+[guide](3-loop/GUIDE.md) walks through applying the controller to a project step by step:
 
 ```bash
 cd 3-loop

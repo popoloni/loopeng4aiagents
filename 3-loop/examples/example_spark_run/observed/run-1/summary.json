@@ -1,0 +1,684 @@
+{
+  "status": "completed",
+  "note": "all selected milestones accepted",
+  "spent_usd": 2.2978,
+  "final_verification": {
+    "passed": 165,
+    "total": 165,
+    "unmapped": 0,
+    "by_milestone": {
+      "M1": {
+        "passed": 12,
+        "total": 12
+      },
+      "M2": {
+        "passed": 12,
+        "total": 12
+      },
+      "M3": {
+        "passed": 17,
+        "total": 17
+      },
+      "M4": {
+        "passed": 11,
+        "total": 11
+      },
+      "M5": {
+        "passed": 12,
+        "total": 12
+      },
+      "M6": {
+        "passed": 14,
+        "total": 14
+      },
+      "M7": {
+        "passed": 7,
+        "total": 7
+      },
+      "M8": {
+        "passed": 7,
+        "total": 7
+      },
+      "M9": {
+        "passed": 7,
+        "total": 7
+      },
+      "M10": {
+        "passed": 6,
+        "total": 6
+      },
+      "M11": {
+        "passed": 6,
+        "total": 6
+      },
+      "M12": {
+        "passed": 5,
+        "total": 5
+      },
+      "M13": {
+        "passed": 7,
+        "total": 7
+      },
+      "M14": {
+        "passed": 6,
+        "total": 6
+      },
+      "M15": {
+        "passed": 7,
+        "total": 7
+      },
+      "M16": {
+        "passed": 6,
+        "total": 6
+      },
+      "M17": {
+        "passed": 5,
+        "total": 5
+      },
+      "M18": {
+        "passed": 7,
+        "total": 7
+      },
+      "M19": {
+        "passed": 6,
+        "total": 6
+      },
+      "M20": {
+        "passed": 5,
+        "total": 5
+      }
+    }
+  },
+  "milestones": {
+    "M1": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.143,
+      "memory_store": null
+    },
+    "M2": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0316,
+      "memory_store": null
+    },
+    "M3": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0304,
+      "memory_store": null
+    },
+    "M4": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0331,
+      "memory_store": "mem_a5a0a6fc139dfb6af"
+    },
+    "M5": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0365,
+      "memory_store": "mem_045fca043a263980f"
+    },
+    "M6": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0411,
+      "memory_store": "mem_4de500054ca42588f"
+    },
+    "M7": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0865,
+      "memory_store": "mem_1595d2d1141a2ea5f"
+    },
+    "M8": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0177,
+      "memory_store": "mem_23e3f79c89422db9"
+    },
+    "M9": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0573,
+      "memory_store": "mem_3aa240d228d69367"
+    },
+    "M10": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0467,
+      "memory_store": "mem_792ead69a6c84a97"
+    },
+    "M11": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0244,
+      "memory_store": "mem_d6431da3dc0173bb"
+    },
+    "M12": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0301,
+      "memory_store": "mem_25cc3afb680cd9dbf"
+    },
+    "M13": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 2,
+      "cost_usd": 0.286,
+      "memory_store": "mem_7040330bf171e7ec"
+    },
+    "M14": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0447,
+      "memory_store": "mem_36e390f8488dbe3bf"
+    },
+    "M15": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 2,
+      "cost_usd": 0.2403,
+      "memory_store": "mem_9cb893a77ea1b35f"
+    },
+    "M16": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 2,
+      "cost_usd": 0.1626,
+      "memory_store": "mem_2d695894860c41c2f"
+    },
+    "M17": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.021,
+      "memory_store": "mem_cece65a0e611ccc3f"
+    },
+    "M18": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.2471,
+      "memory_store": "mem_2cd5b3c80451aedb"
+    },
+    "M19": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0299,
+      "memory_store": "mem_881172e145f64e3df"
+    },
+    "M20": {
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "cost_usd": 0.0421,
+      "memory_store": "mem_8a848ab7efed690cf"
+    }
+  },
+  "memory": [
+    {
+      "milestone": "M1",
+      "dream": "drm_14e33b63b4dcfc20",
+      "status": "completed",
+      "cost": 0.00549386,
+      "store_in": "mem_14e33b63b4dcfc20",
+      "review_passed": false,
+      "chars": 0,
+      "files": [],
+      "forbidden": [],
+      "store_used": null
+    },
+    {
+      "milestone": "M2",
+      "dream": "drm_89a1c9d3de34191d",
+      "status": "completed",
+      "cost": 0.005175239999999999,
+      "store_in": "mem_89a1c9d3de34191d",
+      "review_passed": false,
+      "chars": 0,
+      "files": [],
+      "forbidden": [],
+      "store_used": null
+    },
+    {
+      "milestone": "M3",
+      "dream": "drm_a5a0a6fc139dfb6a",
+      "status": "completed",
+      "cost": 0.0063110300000000005,
+      "store_in": "mem_a5a0a6fc139dfb6a",
+      "review_passed": true,
+      "chars": 5409,
+      "files": [
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "drones.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_a5a0a6fc139dfb6af",
+      "check_flags": 1,
+      "check_cost": 0.010177090000000001,
+      "removed": 1,
+      "unmatched": 0
+    },
+    {
+      "milestone": "M4",
+      "dream": "drm_045fca043a263980",
+      "status": "completed",
+      "cost": 0.0111322,
+      "store_in": "mem_045fca043a263980",
+      "review_passed": true,
+      "chars": 8150,
+      "files": [
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "overload.md",
+        "drones.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_045fca043a263980f",
+      "check_flags": 3,
+      "check_cost": 0.01118028,
+      "removed": 3,
+      "unmatched": 0
+    },
+    {
+      "milestone": "M5",
+      "dream": "drm_4de500054ca42588",
+      "status": "completed",
+      "cost": 0.01213374,
+      "store_in": "mem_4de500054ca42588",
+      "review_passed": true,
+      "chars": 13104,
+      "files": [
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_4de500054ca42588f",
+      "check_flags": 1,
+      "check_cost": 0.01217486,
+      "removed": 1,
+      "unmatched": 0
+    },
+    {
+      "milestone": "M6",
+      "dream": "drm_1595d2d1141a2ea5",
+      "status": "completed",
+      "cost": 0.015482,
+      "store_in": "mem_1595d2d1141a2ea5",
+      "review_passed": true,
+      "chars": 18067,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_1595d2d1141a2ea5f",
+      "check_flags": 3,
+      "check_cost": 0.01543357,
+      "removed": 3,
+      "unmatched": 0
+    },
+    {
+      "milestone": "M7",
+      "dream": "drm_23e3f79c89422db9",
+      "status": "completed",
+      "cost": 0.02490241,
+      "store_in": "mem_23e3f79c89422db9",
+      "review_passed": true,
+      "chars": 14943,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_23e3f79c89422db9",
+      "check_flags": 0,
+      "check_cost": 0.01189389
+    },
+    {
+      "milestone": "M8",
+      "dream": "drm_3aa240d228d69367",
+      "status": "completed",
+      "cost": 0.013304410000000001,
+      "store_in": "mem_3aa240d228d69367",
+      "review_passed": true,
+      "chars": 17369,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_3aa240d228d69367",
+      "check_flags": 0,
+      "check_cost": 0.013445290000000002
+    },
+    {
+      "milestone": "M9",
+      "dream": "drm_792ead69a6c84a97",
+      "status": "completed",
+      "cost": 0.025717669999999995,
+      "store_in": "mem_792ead69a6c84a97",
+      "review_passed": true,
+      "chars": 14854,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_792ead69a6c84a97",
+      "check_flags": 0,
+      "check_cost": 0.016134489999999998
+    },
+    {
+      "milestone": "M10",
+      "dream": "drm_d6431da3dc0173bb",
+      "status": "completed",
+      "cost": 0.01775614,
+      "store_in": "mem_d6431da3dc0173bb",
+      "review_passed": true,
+      "chars": 17622,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_d6431da3dc0173bb",
+      "check_flags": 0,
+      "check_cost": 0.01560759
+    },
+    {
+      "milestone": "M11",
+      "dream": "drm_25cc3afb680cd9db",
+      "status": "completed",
+      "cost": 0.024946209999999993,
+      "store_in": "mem_25cc3afb680cd9db",
+      "review_passed": true,
+      "chars": 19763,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_25cc3afb680cd9dbf",
+      "check_flags": 1,
+      "check_cost": 0.014927180000000002,
+      "removed": 1,
+      "unmatched": 0
+    },
+    {
+      "milestone": "M12",
+      "dream": "drm_7040330bf171e7ec",
+      "status": "completed",
+      "cost": 0.028832900000000005,
+      "store_in": "mem_7040330bf171e7ec",
+      "review_passed": true,
+      "chars": 20026,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_7040330bf171e7ec",
+      "check_flags": 0,
+      "check_cost": 0.01534171
+    },
+    {
+      "milestone": "M13",
+      "dream": "drm_36e390f8488dbe3b",
+      "status": "completed",
+      "cost": 0.02478031,
+      "store_in": "mem_36e390f8488dbe3b",
+      "review_passed": true,
+      "chars": 24627,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_36e390f8488dbe3bf",
+      "check_flags": 4,
+      "check_cost": 0.01728792,
+      "removed": 4,
+      "unmatched": 0
+    },
+    {
+      "milestone": "M14",
+      "dream": "drm_9cb893a77ea1b35f",
+      "status": "completed",
+      "cost": 0.02706505,
+      "store_in": "mem_9cb893a77ea1b35f",
+      "review_passed": true,
+      "chars": 19627,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_9cb893a77ea1b35f",
+      "check_flags": 0,
+      "check_cost": 0.01353846
+    },
+    {
+      "milestone": "M15",
+      "dream": "drm_2d695894860c41c2",
+      "status": "completed",
+      "cost": 0.029062150000000002,
+      "store_in": "mem_2d695894860c41c2",
+      "review_passed": true,
+      "chars": 17113,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_2d695894860c41c2f",
+      "check_flags": 1,
+      "check_cost": 0.017194310000000004,
+      "removed": 1,
+      "unmatched": 0
+    },
+    {
+      "milestone": "M16",
+      "dream": "drm_cece65a0e611ccc3",
+      "status": "completed",
+      "cost": 0.02700694,
+      "store_in": "mem_cece65a0e611ccc3",
+      "review_passed": true,
+      "chars": 15757,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_cece65a0e611ccc3f",
+      "check_flags": 1,
+      "check_cost": 0.013810900000000001,
+      "removed": 1,
+      "unmatched": 0
+    },
+    {
+      "milestone": "M17",
+      "dream": "drm_2cd5b3c80451aedb",
+      "status": "completed",
+      "cost": 0.015354920000000001,
+      "store_in": "mem_2cd5b3c80451aedb",
+      "review_passed": true,
+      "chars": 17627,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_2cd5b3c80451aedb",
+      "check_flags": 0,
+      "check_cost": 0.01906729
+    },
+    {
+      "milestone": "M18",
+      "dream": "drm_881172e145f64e3d",
+      "status": "completed",
+      "cost": 0.0214728,
+      "store_in": "mem_881172e145f64e3d",
+      "review_passed": true,
+      "chars": 20425,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_881172e145f64e3df",
+      "check_flags": 1,
+      "check_cost": 0.01612141,
+      "removed": 1,
+      "unmatched": 0
+    },
+    {
+      "milestone": "M19",
+      "dream": "drm_8a848ab7efed690c",
+      "status": "completed",
+      "cost": 0.026227800000000003,
+      "store_in": "mem_8a848ab7efed690c",
+      "review_passed": true,
+      "chars": 17297,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_8a848ab7efed690cf",
+      "check_flags": 1,
+      "check_cost": 0.01494429,
+      "removed": 1,
+      "unmatched": 0
+    },
+    {
+      "milestone": "M20",
+      "dream": "drm_61117cc0e22a4774",
+      "status": "completed",
+      "cost": 0.01578034,
+      "store_in": "mem_61117cc0e22a4774",
+      "review_passed": true,
+      "chars": 19549,
+      "files": [
+        "shell.md",
+        "workflow.md",
+        "pitfalls.md",
+        "codebase.md",
+        "projection.md",
+        "overload.md",
+        "drones.md",
+        "progression.md"
+      ],
+      "forbidden": [],
+      "store_used": "mem_61117cc0e22a4774",
+      "check_flags": 0,
+      "check_cost": 0.019632780000000002
+    }
+  ],
+  "initial_memory": null
+}

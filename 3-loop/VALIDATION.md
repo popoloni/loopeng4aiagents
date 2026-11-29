@@ -4,10 +4,11 @@ On 29 November 2026 the worked example, [`examples/wordfreq/`](examples/wordfreq
 real Claude Haiku agents through the generic controller.
 - **Project:** three milestones and 15 hidden tests.
 - **Tools:** Claude Code 2.1.332 with model `claude-haiku-5-5`, Python 3.13, Linux.
-- **Offline tests:** before and after the runs, `python3 -B -m unittest discover -s tests` passed 21 of 21.
+- **Offline tests:** before and after the runs, `python3 -B -m unittest discover -s tests` passed 21 of 21 (22 since the `amend` command was added).
 
 These are observations from one small project, recorded so that you know what a run looks like and what it
-costs. They are not a benchmark. The evidence for the design is the SPARK RUN experiment in
+costs. They are not a benchmark. A larger run, the complete SPARK RUN game built by Haiku from an empty folder,
+is recorded in the [SPARK RUN example](examples/example_spark_run/README.md#observed-with-the-generic-controller). The evidence for the design is the SPARK RUN experiment in
 [*The Three Loops, Tested*](https://popoloni.github.io/articles/read/three-loops-tested/).
 
 ## Runs
@@ -80,9 +81,9 @@ for $0.017.
 - **Escalation with a real model.** No run escalated. Escalation, the repair strategy under stagnation,
   rollbacks after a worse attempt, spec-tampering reversion and the budget stop are covered by the offline
   tests with a scripted agent (`tests/test_threeloop.py`).
-- **A spec check that removes lines.** It never flagged a contradiction with a real model here. Its filtering
-  is covered offline with a fake model, and was measured on real dreams in the SPARK RUN experiment: 25 of 27
-  dreamed memories contradicted the spec.
+- **A spec check that removes lines.** It never flagged a contradiction with a real model here. It did in the
+  [SPARK RUN example](examples/example_spark_run/README.md#observed-with-the-generic-controller), where it deleted
+  17 lines from 10 of 18 stores in one complete build and 25 lines from 12 of 21 in the other. Its filtering is also covered offline with a fake model.
 - **Other test runners.** The default `unittest` runner was used in the runs. The pytest command in the
   [guide](GUIDE.md#4-connect-your-test-runner) was checked offline against the example: 0 of 15 tests passed
   on an empty workspace, 15 of 15 on the reference solution, and every test mapped to its milestone. The Jest

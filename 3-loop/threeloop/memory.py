@@ -103,7 +103,7 @@ def run_dream(run, sessions: list[tuple[str, Path]], in_store: str | None) -> di
     for i, (ms, att) in enumerate(sessions, 1):
         (ws / "sessions" / f"{i:03}-{ms}-{att.name}.md").write_text(digest_session(att, ms), encoding="utf-8")
     out_id = "mem_" + did[4:]
-    brief = prompts.DREAM.format(n_in=len(list((ws / "input_store").rglob("*.md"))), n_sess=len(sessions),
+    brief = prompts.DREAM.format(ws=ws.resolve(), n_in=len(list((ws / "input_store").rglob("*.md"))), n_sess=len(sessions),
                                  ms=", ".join(sorted({x for x, _ in sessions})), context=run.cfg["context"],
                                  max_files=m["max_store_files"], target_chars=m["target_store_chars"], instructions=m["instructions"])
     (ddir / "brief.md").write_text(brief, encoding="utf-8")

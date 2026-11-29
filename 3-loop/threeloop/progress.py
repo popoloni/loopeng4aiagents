@@ -2,12 +2,13 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import time
 from collections import Counter
 from pathlib import Path
 
-from . import prompts, verify
+from . import prompts, spec, verify
 from .util import Audit, append_jsonl, digest, read_json, restore, snapshot, write_json
 
 
@@ -164,3 +165,66 @@ class Run:
         self.state["steps"][key] = report
         self.save()
         return report
+
+
+# ---------------------------------------------------------------- a human amends the frozen inputs of a run
+def lock_holder(run_dir: Path) -> int | None:
+    """The pid of a live process running this run folder, or None."""
+    lock = Path(run_dir) / "run.lock"
+    try:
+        pid = int(lock.read_text().strip())
+    except (OSError, ValueError):
+        return None
+    try:
+        os.kill(pid, 0)
+    except OSError:
+        return None
+    return pid
+
+
+def amend(cfg, run_dir, reason: str, by: str) -> dict:
+    """Accept a human change to the spec, the hidden tests or the charter of a run that is not running.
+
+    The frozen hashes normally make a run refuse to resume after such a change. An amendment is the governed
+    exception: the old and new hashes, the reason and who approved it go into the hash-chained governance log.
+    Accepted milestones stay accepted, and every later verification re-runs their tests. Milestones that were not
+    accepted are reopened, and milestones the amended spec adds are built when the run resumes."""
+    run_dir = Path(run_dir).resolve()
+    state_path = run_dir / "state.json"
+    if not state_path.exists():
+        raise SystemExit(f"no run in {run_dir}")
+    if not reason.strip():
+        raise SystemExit("--reason is required: say why the frozen inputs of the run change")
+    pid = lock_holder(run_dir)
+    if pid:
+        raise SystemExit(f"the run is in progress (process {pid}); amend it after it stops")
+    gov = Audit(run_dir / "governance.jsonl")  # refuses a broken chain
+    state = read_json(state_path)
+    before, after = state["frozen"], cfg.frozen()
+    changed = [k for k in after if after[k] != before.get(k)]
+    if not changed:
+        return {"changed": []}
+    ids = [m.id for m in spec.load(cfg)]
+    steps = state["steps"]
+    dropped = [k for k, v in steps.items() if v["status"] == "accepted" and k not in ids]
+    if dropped:
+        raise SystemExit(f"the amended spec no longer defines milestones the run has accepted: {', '.join(dropped)}")
+    accepted = [k for k in ids if steps.get(k, {}).get("status") == "accepted"]
+    reopened = [k for k in list(steps) if steps[k]["status"] != "accepted"]
+    for k in reopened:
+        del steps[k]
+    n = len(state.get("amendments", [])) + 1
+    kept = []
+    for name in ("summary.json", "final_verify.json"):
+        f = run_dir / name
+        if f.exists():
+            f.rename(f.with_name(f"{f.stem}.before-amendment-{n}{f.suffix}"))
+            kept.append(f.with_name(f"{f.stem}.before-amendment-{n}{f.suffix}").name)
+    record = {"amendment": n, "by": by, "reason": reason.strip(), "changed": changed, "frozen_before": before,
+              "frozen_after": after, "accepted": accepted, "reopened": reopened,
+              "to_build": [k for k in ids if k not in accepted], "kept": kept}
+    gov.append("spec_amended", **record)
+    state["frozen"] = after
+    state.setdefault("amendments", []).append({**record, "time": time.strftime("%Y-%m-%dT%H:%M:%S")})
+    write_json(state_path, state)
+    return record

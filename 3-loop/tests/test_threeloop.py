@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from threeloop import cli, config, feedback, memory, runner, spec, verify  # noqa: E402
+from threeloop import cli, config, feedback, memory, progress, runner, spec, verify  # noqa: E402
 from threeloop.executor import ScriptExecutor  # noqa: E402
 from threeloop.progress import Run  # noqa: E402
 from threeloop.util import Audit, read_json  # noqa: E402
@@ -223,6 +223,31 @@ class TestLoops(Base):
         self.assertEqual(calls, [])
         self.assertEqual(s["milestones"]["M1"]["reason"], "run_budget_exhausted")
 
+    def test_amend_logs_a_human_change_and_lets_the_run_resume(self):
+        def act(ws, prompt, n):
+            copy_reference(ws)
+        ex = ScriptExecutor(act)
+        runner.run(self.cfg(), self.run_dir, ex, only=["M1"])
+        charter = self.project / "threeloop.json"
+        raw = json.loads(charter.read_text())
+        raw["agent"]["rules"].append("A rule added after the run started.")
+        charter.write_text(json.dumps(raw))
+        with self.assertRaisesRegex(SystemExit, "config changed"):
+            Run(self.run_dir, self.cfg(), ScriptExecutor(lambda *a: None))
+        with self.assertRaisesRegex(SystemExit, "reason"):
+            progress.amend(self.cfg(), self.run_dir, " ", "tester")
+        (self.run_dir / "run.lock").write_text(str(os.getpid()))
+        with self.assertRaisesRegex(SystemExit, "in progress"):
+            progress.amend(self.cfg(), self.run_dir, "a new rule", "tester")
+        (self.run_dir / "run.lock").unlink()
+        rec = progress.amend(self.cfg(), self.run_dir, "a new rule", "tester")
+        self.assertEqual((rec["changed"], rec["accepted"], rec["to_build"], rec["by"]), (["config"], ["M1"], ["M2", "M3"], "tester"))
+        self.assertEqual(self.gov_events()[-1], "spec_amended")
+        Audit(self.run_dir / "governance.jsonl")  # the chain still verifies
+        s = runner.run(self.cfg(), self.run_dir, ex)
+        self.assertEqual((s["status"], ex.calls), ("completed", 3), "M1 is kept; M2 and M3 are built after the amendment")
+        self.assertFalse((self.run_dir / "run.lock").exists(), "the lock is released when the run ends")
+
     def test_rerun_resumes_without_redoing_accepted_milestones(self):
         def act(ws, prompt, n):
             copy_reference(ws)
@@ -257,6 +282,12 @@ class TestMemory(Base):
         self.assertIn(f"Memory store {first['store_used']}", prompts_seen[1])
         self.assertNotIn("underscores inside words", prompts_seen[1])
         self.assertIn("memory_adopted", self.gov_events())
+        # The brief names the output folder by its absolute path: in a real run, a dream given only relative
+        # paths and an empty input store once wrote its files one folder too high, and the store was lost.
+        briefs = list((self.run_dir / "dreams").glob("*/brief.md"))
+        self.assertTrue(briefs)
+        for brief in briefs:
+            self.assertIn(f"`{(brief.parent / 'ws').resolve()}/output_store/`", brief.read_text())
 
     def test_review_rejects_pointers_to_hidden_tests(self):
         r = Run(self.run_dir, self.cfg(), ScriptExecutor(lambda *a: None))

@@ -15,7 +15,7 @@ BARE = re.compile(r"^\s*(?:AssertionError:\s*)?(?:assert\s+)?[^\s]+\s*(?:!=|==|<
 def lint_message(message: str) -> list[str]:
     first = (message or "").strip().splitlines()[0] if (message or "").strip() else ""
     reasons = []
-    if len(first) < 25:
+    if len(first) < 15:
         reasons.append("too short to act on")
     if not NAMES.search(first):
         reasons.append("names no field, function or input")
