@@ -1,0 +1,1187 @@
+{
+  "gameDir": "/tmp/claude-0/-home-claude/872be8d3-1231-5cb7-8140-842a3401f00f/scratchpad/m14run/F1-02/workspace",
+  "milestones": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14"
+  ],
+  "summary": {
+    "total": 129,
+    "passed": 129,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "AC-1.1",
+      "milestone": "M1",
+      "cls": "quality",
+      "title": "file:// load without errors or network",
+      "pass": true,
+      "message": "",
+      "ms": 2195
+    },
+    {
+      "id": "AC-1.2",
+      "milestone": "M1",
+      "cls": "hook-contract",
+      "title": "hook functions exist",
+      "pass": true,
+      "message": "",
+      "ms": 152
+    },
+    {
+      "id": "AC-1.3",
+      "milestone": "M1",
+      "cls": "hook-contract",
+      "title": "state shape and copy semantics",
+      "pass": true,
+      "message": "",
+      "ms": 145
+    },
+    {
+      "id": "AC-1.4",
+      "milestone": "M1",
+      "cls": "geometry",
+      "title": "maze matches spec",
+      "pass": true,
+      "message": "",
+      "ms": 137
+    },
+    {
+      "id": "AC-1.5",
+      "milestone": "M1",
+      "cls": "geometry",
+      "title": "reset defaults and options",
+      "pass": true,
+      "message": "",
+      "ms": 102
+    },
+    {
+      "id": "AC-1.6",
+      "milestone": "M1",
+      "cls": "timing",
+      "title": "test mode only advances via step",
+      "pass": true,
+      "message": "",
+      "ms": 624
+    },
+    {
+      "id": "AC-1.7",
+      "milestone": "M1",
+      "cls": "timing",
+      "title": "ready lasts 120 ticks",
+      "pass": true,
+      "message": "",
+      "ms": 121
+    },
+    {
+      "id": "AC-1.8",
+      "milestone": "M1",
+      "cls": "dom",
+      "title": "DOM contract",
+      "pass": true,
+      "message": "",
+      "ms": 126
+    },
+    {
+      "id": "AC-1.9",
+      "milestone": "M1",
+      "cls": "dom",
+      "title": "HUD reflects state",
+      "pass": true,
+      "message": "",
+      "ms": 176
+    },
+    {
+      "id": "AC-1.10",
+      "milestone": "M1",
+      "cls": "timing",
+      "title": "real-time play from title",
+      "pass": true,
+      "message": "",
+      "ms": 3132
+    },
+    {
+      "id": "AC-1.11",
+      "milestone": "M1",
+      "cls": "geometry",
+      "title": "starting positions",
+      "pass": true,
+      "message": "",
+      "ms": 116
+    },
+    {
+      "id": "AC-1.12",
+      "milestone": "M1",
+      "cls": "quality",
+      "title": "files and no external URLs",
+      "pass": true,
+      "message": "",
+      "ms": 2
+    },
+    {
+      "id": "AC-2.1",
+      "milestone": "M2",
+      "cls": "movement",
+      "title": "Spark speed on a straight corridor",
+      "pass": true,
+      "message": "",
+      "ms": 166
+    },
+    {
+      "id": "AC-2.2",
+      "milestone": "M2",
+      "cls": "movement",
+      "title": "walls stop Spark",
+      "pass": true,
+      "message": "",
+      "ms": 212
+    },
+    {
+      "id": "AC-2.3",
+      "milestone": "M2",
+      "cls": "movement",
+      "title": "buffered turn at the next junction",
+      "pass": true,
+      "message": "",
+      "ms": 186
+    },
+    {
+      "id": "AC-2.4",
+      "milestone": "M2",
+      "cls": "movement",
+      "title": "instant reversal",
+      "pass": true,
+      "message": "",
+      "ms": 205
+    },
+    {
+      "id": "AC-2.5",
+      "milestone": "M2",
+      "cls": "movement",
+      "title": "tunnel wrap",
+      "pass": true,
+      "message": "",
+      "ms": 191
+    },
+    {
+      "id": "AC-2.6",
+      "milestone": "M2",
+      "cls": "movement",
+      "title": "Spark never enters the gate",
+      "pass": true,
+      "message": "",
+      "ms": 154
+    },
+    {
+      "id": "AC-2.7",
+      "milestone": "M2",
+      "cls": "scoring",
+      "title": "bits removed and scored",
+      "pass": true,
+      "message": "",
+      "ms": 158
+    },
+    {
+      "id": "AC-2.8",
+      "milestone": "M2",
+      "cls": "scoring",
+      "title": "core scores 50",
+      "pass": true,
+      "message": "",
+      "ms": 162
+    },
+    {
+      "id": "AC-2.9",
+      "milestone": "M2",
+      "cls": "scoring",
+      "title": "bitsRemaining invariant",
+      "pass": true,
+      "message": "",
+      "ms": 197
+    },
+    {
+      "id": "AC-2.10",
+      "milestone": "M2",
+      "cls": "rules",
+      "title": "level completion",
+      "pass": true,
+      "message": "",
+      "ms": 216
+    },
+    {
+      "id": "AC-2.11",
+      "milestone": "M2",
+      "cls": "timing",
+      "title": "determinism",
+      "pass": true,
+      "message": "",
+      "ms": 442
+    },
+    {
+      "id": "AC-2.12",
+      "milestone": "M2",
+      "cls": "movement",
+      "title": "Spark speed per level",
+      "pass": true,
+      "message": "",
+      "ms": 151
+    },
+    {
+      "id": "AC-3.1",
+      "milestone": "M3",
+      "cls": "ai",
+      "title": "hunter chase target",
+      "pass": true,
+      "message": "",
+      "ms": 113
+    },
+    {
+      "id": "AC-3.2",
+      "milestone": "M3",
+      "cls": "ai",
+      "title": "scout chase target",
+      "pass": true,
+      "message": "",
+      "ms": 145
+    },
+    {
+      "id": "AC-3.3",
+      "milestone": "M3",
+      "cls": "ai",
+      "title": "pincer chase target",
+      "pass": true,
+      "message": "",
+      "ms": 148
+    },
+    {
+      "id": "AC-3.4",
+      "milestone": "M3",
+      "cls": "ai",
+      "title": "drifter chase target",
+      "pass": true,
+      "message": "",
+      "ms": 99
+    },
+    {
+      "id": "AC-3.5",
+      "milestone": "M3",
+      "cls": "ai",
+      "title": "scatter corners",
+      "pass": true,
+      "message": "",
+      "ms": 160
+    },
+    {
+      "id": "AC-3.6",
+      "milestone": "M3",
+      "cls": "ai",
+      "title": "decision rule at junctions",
+      "pass": true,
+      "message": "",
+      "ms": 151
+    },
+    {
+      "id": "AC-3.7",
+      "milestone": "M3",
+      "cls": "rules",
+      "title": "no reversals outside mode switches",
+      "pass": true,
+      "message": "",
+      "ms": 205
+    },
+    {
+      "id": "AC-3.8",
+      "milestone": "M3",
+      "cls": "timing",
+      "title": "level 1 mode schedule",
+      "pass": true,
+      "message": "",
+      "ms": 226
+    },
+    {
+      "id": "AC-3.9",
+      "milestone": "M3",
+      "cls": "rules",
+      "title": "reversal on mode switch",
+      "pass": true,
+      "message": "",
+      "ms": 172
+    },
+    {
+      "id": "AC-3.10",
+      "milestone": "M3",
+      "cls": "movement",
+      "title": "active drone speed",
+      "pass": true,
+      "message": "",
+      "ms": 124
+    },
+    {
+      "id": "AC-3.11",
+      "milestone": "M3",
+      "cls": "movement",
+      "title": "tunnel slowdown",
+      "pass": true,
+      "message": "",
+      "ms": 113
+    },
+    {
+      "id": "AC-3.12",
+      "milestone": "M3",
+      "cls": "rules",
+      "title": "level 1 release thresholds",
+      "pass": true,
+      "message": "",
+      "ms": 175
+    },
+    {
+      "id": "AC-3.13",
+      "milestone": "M3",
+      "cls": "rules",
+      "title": "idle-timer release",
+      "pass": true,
+      "message": "",
+      "ms": 200
+    },
+    {
+      "id": "AC-3.14",
+      "milestone": "M3",
+      "cls": "rules",
+      "title": "leaving through the gate",
+      "pass": true,
+      "message": "",
+      "ms": 175
+    },
+    {
+      "id": "AC-3.15",
+      "milestone": "M3",
+      "cls": "rules",
+      "title": "collision kills Spark",
+      "pass": true,
+      "message": "",
+      "ms": 201
+    },
+    {
+      "id": "AC-3.16",
+      "milestone": "M3",
+      "cls": "rules",
+      "title": "game over on last life",
+      "pass": true,
+      "message": "",
+      "ms": 163
+    },
+    {
+      "id": "AC-3.17",
+      "milestone": "M3",
+      "cls": "rules",
+      "title": "drones stay on walkable tiles",
+      "pass": true,
+      "message": "",
+      "ms": 205
+    },
+    {
+      "id": "AC-4.1",
+      "milestone": "M4",
+      "cls": "rules",
+      "title": "core starts overload",
+      "pass": true,
+      "message": "",
+      "ms": 144
+    },
+    {
+      "id": "AC-4.2",
+      "milestone": "M4",
+      "cls": "movement",
+      "title": "frightened and overload speeds",
+      "pass": true,
+      "message": "",
+      "ms": 150
+    },
+    {
+      "id": "AC-4.3",
+      "milestone": "M4",
+      "cls": "ai",
+      "title": "frightened movement deterministic",
+      "pass": true,
+      "message": "",
+      "ms": 404
+    },
+    {
+      "id": "AC-4.4",
+      "milestone": "M4",
+      "cls": "timing",
+      "title": "flashing in the last 120 ticks",
+      "pass": true,
+      "message": "",
+      "ms": 159
+    },
+    {
+      "id": "AC-4.5",
+      "milestone": "M4",
+      "cls": "rules",
+      "title": "overload ends and pauses the mode schedule",
+      "pass": true,
+      "message": "",
+      "ms": 500
+    },
+    {
+      "id": "AC-4.6",
+      "milestone": "M4",
+      "cls": "scoring",
+      "title": "chain scoring and returning",
+      "pass": true,
+      "message": "",
+      "ms": 191
+    },
+    {
+      "id": "AC-4.7",
+      "milestone": "M4",
+      "cls": "rules",
+      "title": "returning drone re-enters and leaves",
+      "pass": true,
+      "message": "",
+      "ms": 180
+    },
+    {
+      "id": "AC-4.8",
+      "milestone": "M4",
+      "cls": "rules",
+      "title": "frightened and returning drones are harmless",
+      "pass": true,
+      "message": "",
+      "ms": 144
+    },
+    {
+      "id": "AC-4.9",
+      "milestone": "M4",
+      "cls": "scoring",
+      "title": "second core restarts overload and chain",
+      "pass": true,
+      "message": "",
+      "ms": 151
+    },
+    {
+      "id": "AC-4.10",
+      "milestone": "M4",
+      "cls": "timing",
+      "title": "overload duration per level",
+      "pass": true,
+      "message": "",
+      "ms": 225
+    },
+    {
+      "id": "AC-4.11",
+      "milestone": "M4",
+      "cls": "rules",
+      "title": "docked drones unaffected",
+      "pass": true,
+      "message": "",
+      "ms": 125
+    },
+    {
+      "id": "AC-5.1",
+      "milestone": "M5",
+      "cls": "scoring",
+      "title": "first bonus at 60",
+      "pass": true,
+      "message": "",
+      "ms": 142
+    },
+    {
+      "id": "AC-5.2",
+      "milestone": "M5",
+      "cls": "scoring",
+      "title": "second bonus at 150",
+      "pass": true,
+      "message": "",
+      "ms": 146
+    },
+    {
+      "id": "AC-5.3",
+      "milestone": "M5",
+      "cls": "timing",
+      "title": "bonus expires after 540 ticks",
+      "pass": true,
+      "message": "",
+      "ms": 175
+    },
+    {
+      "id": "AC-5.4",
+      "milestone": "M5",
+      "cls": "scoring",
+      "title": "eating the bonus",
+      "pass": true,
+      "message": "",
+      "ms": 152
+    },
+    {
+      "id": "AC-5.5",
+      "milestone": "M5",
+      "cls": "scoring",
+      "title": "bonus table",
+      "pass": true,
+      "message": "",
+      "ms": 245
+    },
+    {
+      "id": "AC-5.6",
+      "milestone": "M5",
+      "cls": "scoring",
+      "title": "extra life once at 10,000",
+      "pass": true,
+      "message": "",
+      "ms": 125
+    },
+    {
+      "id": "AC-5.7",
+      "milestone": "M5",
+      "cls": "movement",
+      "title": "speed tables",
+      "pass": true,
+      "message": "",
+      "ms": 206
+    },
+    {
+      "id": "AC-5.8",
+      "milestone": "M5",
+      "cls": "rules",
+      "title": "mode schedules on levels 2 and 5",
+      "pass": true,
+      "message": "",
+      "ms": 322
+    },
+    {
+      "id": "AC-5.9",
+      "milestone": "M5",
+      "cls": "rules",
+      "title": "release thresholds on levels 2 and 3",
+      "pass": true,
+      "message": "",
+      "ms": 170
+    },
+    {
+      "id": "AC-5.10",
+      "milestone": "M5",
+      "cls": "rules",
+      "title": "overdrive",
+      "pass": true,
+      "message": "",
+      "ms": 132
+    },
+    {
+      "id": "AC-5.11",
+      "milestone": "M5",
+      "cls": "rules",
+      "title": "release delays after a lost life",
+      "pass": true,
+      "message": "",
+      "ms": 179
+    },
+    {
+      "id": "AC-5.12",
+      "milestone": "M5",
+      "cls": "rules",
+      "title": "next level uses its tables",
+      "pass": true,
+      "message": "",
+      "ms": 197
+    },
+    {
+      "id": "AC-6.1",
+      "milestone": "M6",
+      "cls": "dom",
+      "title": "title, ready and playing overlays",
+      "pass": true,
+      "message": "",
+      "ms": 2334
+    },
+    {
+      "id": "AC-6.2",
+      "milestone": "M6",
+      "cls": "input",
+      "title": "keyboard sets nextDir",
+      "pass": true,
+      "message": "",
+      "ms": 147
+    },
+    {
+      "id": "AC-6.3",
+      "milestone": "M6",
+      "cls": "dom",
+      "title": "pause and resume",
+      "pass": true,
+      "message": "",
+      "ms": 152
+    },
+    {
+      "id": "AC-6.4",
+      "milestone": "M6",
+      "cls": "audio",
+      "title": "mute toggle persists",
+      "pass": true,
+      "message": "",
+      "ms": 202
+    },
+    {
+      "id": "AC-6.5",
+      "milestone": "M6",
+      "cls": "audio",
+      "title": "lastSfx names",
+      "pass": true,
+      "message": "",
+      "ms": 129
+    },
+    {
+      "id": "AC-6.6",
+      "milestone": "M6",
+      "cls": "audio",
+      "title": "works without Web Audio",
+      "pass": true,
+      "message": "",
+      "ms": 128
+    },
+    {
+      "id": "AC-6.7",
+      "milestone": "M6",
+      "cls": "persistence",
+      "title": "high score persists",
+      "pass": true,
+      "message": "",
+      "ms": 218
+    },
+    {
+      "id": "AC-6.8",
+      "milestone": "M6",
+      "cls": "dom",
+      "title": "game over to title to new game",
+      "pass": true,
+      "message": "",
+      "ms": 161
+    },
+    {
+      "id": "AC-6.9",
+      "milestone": "M6",
+      "cls": "a11y",
+      "title": "announcer",
+      "pass": true,
+      "message": "",
+      "ms": 139
+    },
+    {
+      "id": "AC-6.10",
+      "milestone": "M6",
+      "cls": "a11y",
+      "title": "reduced motion",
+      "pass": true,
+      "message": "",
+      "ms": 251
+    },
+    {
+      "id": "AC-6.11",
+      "milestone": "M6",
+      "cls": "input",
+      "title": "touch d-pad and swipe",
+      "pass": true,
+      "message": "",
+      "ms": 313
+    },
+    {
+      "id": "AC-6.12",
+      "milestone": "M6",
+      "cls": "dom",
+      "title": "responsive canvas",
+      "pass": true,
+      "message": "",
+      "ms": 997
+    },
+    {
+      "id": "AC-6.13",
+      "milestone": "M6",
+      "cls": "quality",
+      "title": "performance",
+      "pass": true,
+      "message": "",
+      "ms": 165
+    },
+    {
+      "id": "AC-6.14",
+      "milestone": "M6",
+      "cls": "quality",
+      "title": "soak test with invariants",
+      "pass": true,
+      "message": "",
+      "ms": 651
+    },
+    {
+      "id": "AC-7.1",
+      "milestone": "M7",
+      "cls": "hook-contract",
+      "title": "view3d hook members",
+      "pass": true,
+      "message": "",
+      "ms": 124
+    },
+    {
+      "id": "AC-7.2",
+      "milestone": "M7",
+      "cls": "dom",
+      "title": "new DOM elements",
+      "pass": true,
+      "message": "",
+      "ms": 149
+    },
+    {
+      "id": "AC-7.3",
+      "milestone": "M7",
+      "cls": "dom",
+      "title": "switching the view",
+      "pass": true,
+      "message": "",
+      "ms": 200
+    },
+    {
+      "id": "AC-7.4",
+      "milestone": "M7",
+      "cls": "input",
+      "title": "KeyV, KeyC and the buttons",
+      "pass": true,
+      "message": "",
+      "ms": 202
+    },
+    {
+      "id": "AC-7.5",
+      "milestone": "M7",
+      "cls": "persistence",
+      "title": "view and camera persist",
+      "pass": true,
+      "message": "",
+      "ms": 375
+    },
+    {
+      "id": "AC-7.6",
+      "milestone": "M7",
+      "cls": "quality",
+      "title": "view changes do not touch the game",
+      "pass": true,
+      "message": "",
+      "ms": 155
+    },
+    {
+      "id": "AC-7.7",
+      "milestone": "M7",
+      "cls": "dom",
+      "title": "canvas size and scaling",
+      "pass": true,
+      "message": "",
+      "ms": 993
+    },
+    {
+      "id": "AC-8.1",
+      "milestone": "M8",
+      "cls": "projection",
+      "title": "project() follows the formulas",
+      "pass": true,
+      "message": "",
+      "ms": 209
+    },
+    {
+      "id": "AC-8.2",
+      "milestone": "M8",
+      "cls": "projection",
+      "title": "near plane",
+      "pass": true,
+      "message": "",
+      "ms": 140
+    },
+    {
+      "id": "AC-8.3",
+      "milestone": "M8",
+      "cls": "camera",
+      "title": "snap after reset",
+      "pass": true,
+      "message": "",
+      "ms": 270
+    },
+    {
+      "id": "AC-8.4",
+      "milestone": "M8",
+      "cls": "camera",
+      "title": "glide rule for one tick",
+      "pass": true,
+      "message": "",
+      "ms": 419
+    },
+    {
+      "id": "AC-8.5",
+      "milestone": "M8",
+      "cls": "camera",
+      "title": "convergence",
+      "pass": true,
+      "message": "",
+      "ms": 265
+    },
+    {
+      "id": "AC-8.6",
+      "milestone": "M8",
+      "cls": "camera",
+      "title": "yaw takes the shortest way round",
+      "pass": true,
+      "message": "",
+      "ms": 189
+    },
+    {
+      "id": "AC-8.7",
+      "milestone": "M8",
+      "cls": "camera",
+      "title": "reduced motion removes the glide",
+      "pass": true,
+      "message": "",
+      "ms": 247
+    },
+    {
+      "id": "AC-9.1",
+      "milestone": "M9",
+      "cls": "render",
+      "title": "wall tops and floor from above",
+      "pass": true,
+      "message": "",
+      "ms": 324
+    },
+    {
+      "id": "AC-9.2",
+      "milestone": "M9",
+      "cls": "render",
+      "title": "bits and cores",
+      "pass": true,
+      "message": "",
+      "ms": 243
+    },
+    {
+      "id": "AC-9.3",
+      "milestone": "M9",
+      "cls": "render",
+      "title": "Spark and drone sprites",
+      "pass": true,
+      "message": "",
+      "ms": 290
+    },
+    {
+      "id": "AC-9.4",
+      "milestone": "M9",
+      "cls": "render",
+      "title": "side faces seen in first person",
+      "pass": true,
+      "message": "",
+      "ms": 317
+    },
+    {
+      "id": "AC-9.5",
+      "milestone": "M9",
+      "cls": "render",
+      "title": "occlusion by walls",
+      "pass": true,
+      "message": "",
+      "ms": 182
+    },
+    {
+      "id": "AC-9.6",
+      "milestone": "M9",
+      "cls": "render",
+      "title": "nearer sprite wins",
+      "pass": true,
+      "message": "",
+      "ms": 182
+    },
+    {
+      "id": "AC-9.7",
+      "milestone": "M9",
+      "cls": "render",
+      "title": "gate and background",
+      "pass": true,
+      "message": "",
+      "ms": 259
+    },
+    {
+      "id": "AC-10.1",
+      "milestone": "M10",
+      "cls": "render",
+      "title": "frightened and returning drones",
+      "pass": true,
+      "message": "",
+      "ms": 2161
+    },
+    {
+      "id": "AC-10.2",
+      "milestone": "M10",
+      "cls": "render",
+      "title": "eaten collectibles disappear",
+      "pass": true,
+      "message": "",
+      "ms": 232
+    },
+    {
+      "id": "AC-10.3",
+      "milestone": "M10",
+      "cls": "render",
+      "title": "Spark shrinks while dying",
+      "pass": true,
+      "message": "",
+      "ms": 242
+    },
+    {
+      "id": "AC-10.4",
+      "milestone": "M10",
+      "cls": "render",
+      "title": "bonus item",
+      "pass": true,
+      "message": "",
+      "ms": 215
+    },
+    {
+      "id": "AC-10.5",
+      "milestone": "M10",
+      "cls": "render",
+      "title": "level-complete flash",
+      "pass": true,
+      "message": "",
+      "ms": 731
+    },
+    {
+      "id": "AC-10.6",
+      "milestone": "M10",
+      "cls": "timing",
+      "title": "automatic drawing",
+      "pass": true,
+      "message": "",
+      "ms": 785
+    },
+    {
+      "id": "AC-11.1",
+      "milestone": "M11",
+      "cls": "dom",
+      "title": "real-time play in 3D view",
+      "pass": true,
+      "message": "",
+      "ms": 3519
+    },
+    {
+      "id": "AC-11.2",
+      "milestone": "M11",
+      "cls": "input",
+      "title": "swipe and d-pad in 3D view",
+      "pass": true,
+      "message": "",
+      "ms": 420
+    },
+    {
+      "id": "AC-11.3",
+      "milestone": "M11",
+      "cls": "a11y",
+      "title": "announcements and label",
+      "pass": true,
+      "message": "",
+      "ms": 116
+    },
+    {
+      "id": "AC-11.4",
+      "milestone": "M11",
+      "cls": "dom",
+      "title": "layout in 3D view",
+      "pass": true,
+      "message": "",
+      "ms": 591
+    },
+    {
+      "id": "AC-11.5",
+      "milestone": "M11",
+      "cls": "dom",
+      "title": "overlays in 3D view",
+      "pass": true,
+      "message": "",
+      "ms": 147
+    },
+    {
+      "id": "AC-11.6",
+      "milestone": "M11",
+      "cls": "quality",
+      "title": "3D view does not change the game",
+      "pass": true,
+      "message": "",
+      "ms": 8614
+    },
+    {
+      "id": "AC-12.1",
+      "milestone": "M12",
+      "cls": "quality",
+      "title": "render() speed",
+      "pass": true,
+      "message": "",
+      "ms": 634
+    },
+    {
+      "id": "AC-12.2",
+      "milestone": "M12",
+      "cls": "quality",
+      "title": "step(3600) in 3D view",
+      "pass": true,
+      "message": "",
+      "ms": 373
+    },
+    {
+      "id": "AC-12.3",
+      "milestone": "M12",
+      "cls": "quality",
+      "title": "soak with view switching",
+      "pass": true,
+      "message": "",
+      "ms": 17734
+    },
+    {
+      "id": "AC-12.4",
+      "milestone": "M12",
+      "cls": "timing",
+      "title": "determinism including the camera",
+      "pass": true,
+      "message": "",
+      "ms": 5115
+    },
+    {
+      "id": "AC-12.5",
+      "milestone": "M12",
+      "cls": "quality",
+      "title": "static rules and requests",
+      "pass": true,
+      "message": "",
+      "ms": 1641
+    },
+    {
+      "id": "AC-13.1",
+      "milestone": "M13",
+      "cls": "hook-contract",
+      "title": "endless reset and state shape",
+      "pass": true,
+      "message": "",
+      "ms": 102
+    },
+    {
+      "id": "AC-13.2",
+      "milestone": "M13",
+      "cls": "generation",
+      "title": "chunk template sequence",
+      "pass": true,
+      "message": "",
+      "ms": 151
+    },
+    {
+      "id": "AC-13.3",
+      "milestone": "M13",
+      "cls": "generation",
+      "title": "tileAt and the templates",
+      "pass": true,
+      "message": "",
+      "ms": 181
+    },
+    {
+      "id": "AC-13.4",
+      "milestone": "M13",
+      "cls": "generation",
+      "title": "generation ahead of Spark",
+      "pass": true,
+      "message": "",
+      "ms": 179
+    },
+    {
+      "id": "AC-13.5",
+      "milestone": "M13",
+      "cls": "movement",
+      "title": "Spark moves in the endless maze",
+      "pass": true,
+      "message": "",
+      "ms": 176
+    },
+    {
+      "id": "AC-13.6",
+      "milestone": "M13",
+      "cls": "scoring",
+      "title": "bits and cores",
+      "pass": true,
+      "message": "",
+      "ms": 182
+    },
+    {
+      "id": "AC-13.7",
+      "milestone": "M13",
+      "cls": "quality",
+      "title": "determinism and the classic game",
+      "pass": true,
+      "message": "",
+      "ms": 881
+    },
+    {
+      "id": "AC-14.1",
+      "milestone": "M14",
+      "cls": "glitch",
+      "title": "glitch start and first second",
+      "pass": true,
+      "message": "",
+      "ms": 139
+    },
+    {
+      "id": "AC-14.2",
+      "milestone": "M14",
+      "cls": "glitch",
+      "title": "glitch speed schedule and catch-up",
+      "pass": true,
+      "message": "",
+      "ms": 501
+    },
+    {
+      "id": "AC-14.3",
+      "milestone": "M14",
+      "cls": "rules",
+      "title": "the glitch kills",
+      "pass": true,
+      "message": "",
+      "ms": 153
+    },
+    {
+      "id": "AC-14.4",
+      "milestone": "M14",
+      "cls": "generation",
+      "title": "rows behind the glitch are discarded",
+      "pass": true,
+      "message": "",
+      "ms": 141
+    },
+    {
+      "id": "AC-14.5",
+      "milestone": "M14",
+      "cls": "rules",
+      "title": "distance",
+      "pass": true,
+      "message": "",
+      "ms": 134
+    },
+    {
+      "id": "AC-14.6",
+      "milestone": "M14",
+      "cls": "glitch",
+      "title": "freezeGlitch and setGlitch",
+      "pass": true,
+      "message": "",
+      "ms": 154
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{"item": "spec-check/mem_init", "attempt": 0, "cost_usd": 0.00217373, "cost_known": true, "time": "2026-12-02T19:47:47"}
+{"item": "M1/attempt_01", "attempt": 1, "cost_usd": 0.01011021, "cost_known": true, "time": "2026-12-02T19:48:26"}
+{"item": "dream/drm_473ccf0c8f9eb7f0", "attempt": 0, "cost_usd": 0.006808310000000001, "cost_known": true, "time": "2026-12-02T19:48:56"}
+{"item": "spec-check/mem_473ccf0c8f9eb7f0", "attempt": 0, "cost_usd": 0.00253139, "cost_known": true, "time": "2026-12-02T19:49:03"}
+{"item": "M2/attempt_01", "attempt": 1, "cost_usd": 0.006437429999999999, "cost_known": true, "time": "2026-12-02T19:49:24"}
+{"item": "dream/drm_e81afd42a2f0ee21", "attempt": 0, "cost_usd": 0.0075299, "cost_known": true, "time": "2026-12-02T19:49:53"}
+{"item": "spec-check/mem_e81afd42a2f0ee21", "attempt": 0, "cost_usd": 0.00359007, "cost_known": true, "time": "2026-12-02T19:50:07"}
+{"item": "M3/attempt_01", "attempt": 1, "cost_usd": 0.00947869, "cost_known": true, "time": "2026-12-02T19:50:41"}
+{"item": "dream/drm_e69a33d865ae5d2c", "attempt": 0, "cost_usd": 0.00875766, "cost_known": true, "time": "2026-12-02T19:51:15"}
+{"item": "spec-check/mem_e69a33d865ae5d2c", "attempt": 0, "cost_usd": 0.00508716, "cost_known": true, "time": "2026-12-02T19:51:40"}
+{"item": "M4/attempt_01", "attempt": 1, "cost_usd": 0.0062546599999999996, "cost_known": true, "time": "2026-12-02T19:51:59"}
+{"item": "dream/drm_5f49616b19ea3c61", "attempt": 0, "cost_usd": 0.00770134, "cost_known": true, "time": "2026-12-02T19:52:24"}
+{"item": "spec-check/mem_5f49616b19ea3c61", "attempt": 0, "cost_usd": 0.00353289, "cost_known": true, "time": "2026-12-02T19:52:36"}
+{"item": "M5/attempt_01", "attempt": 1, "cost_usd": 0.009297, "cost_known": true, "time": "2026-12-02T19:53:08"}
+{"item": "dream/drm_2062ef240ed876bc", "attempt": 0, "cost_usd": 0.00910179, "cost_known": true, "time": "2026-12-02T19:53:38"}
+{"item": "spec-check/mem_2062ef240ed876bc", "attempt": 0, "cost_usd": 0.00406477, "cost_known": true, "time": "2026-12-02T19:53:53"}

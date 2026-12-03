@@ -1,0 +1,338 @@
+{
+ "F0": [
+  {
+   "run": "F0-01",
+   "cost": 0.43151483,
+   "attempts": {
+    "M13": 2,
+    "M14": 3
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F0-02",
+   "cost": 0.29859078,
+   "attempts": {
+    "M13": 2,
+    "M14": 1
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F0-03",
+   "cost": 0.3511446700000001,
+   "attempts": {
+    "M13": 2,
+    "M14": 1
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F0-04",
+   "cost": 0.28368037,
+   "attempts": {
+    "M13": 2,
+    "M14": 1
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F0-05",
+   "cost": 0.30403077999999994,
+   "attempts": {
+    "M13": 2,
+    "M14": 1
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  }
+ ],
+ "F1": [
+  {
+   "run": "F1-01",
+   "cost": 0.50952942,
+   "attempts": {
+    "M13": 2,
+    "M14": 2
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F1-02",
+   "cost": 0.45945887999999996,
+   "attempts": {
+    "M13": 2,
+    "M14": 1
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F1-03",
+   "cost": 0.45318002000000007,
+   "attempts": {
+    "M13": 2,
+    "M14": 2
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F1-04",
+   "cost": 0.31950036,
+   "attempts": {
+    "M13": 2,
+    "M14": 1
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F1-05",
+   "cost": 0.41817588000000006,
+   "attempts": {
+    "M13": 2,
+    "M14": 3
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  }
+ ],
+ "F2": [
+  {
+   "run": "F2-01",
+   "cost": 0.47670573000000005,
+   "attempts": {
+    "M13": 2,
+    "M14": 1
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F2-02",
+   "cost": 0.28465284,
+   "attempts": {
+    "M13": 2,
+    "M14": 1
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F2-03",
+   "cost": 0.35031273,
+   "attempts": {
+    "M13": 2,
+    "M14": 1
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F2-04",
+   "cost": 0.29962134000000007,
+   "attempts": {
+    "M13": 1,
+    "M14": 1
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": true,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  },
+  {
+   "run": "F2-05",
+   "cost": 0.32572645000000006,
+   "attempts": {
+    "M13": 2,
+    "M14": 2
+   },
+   "status": {
+    "M13": "accepted",
+    "M14": "accepted"
+   },
+   "escalated": false,
+   "first_try": false,
+   "acc_pass": 129,
+   "acc_total": 129,
+   "acc_fail_ids": [],
+   "oracle_pass": 94,
+   "oracle_total": 94,
+   "oracle_miss": [],
+   "clean": true,
+   "clean_ignoring_escalation": true
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+  "frozen": {
+    "spec": "4e0b6e41067c53c81826527f6cf713f32dbeda6d25ad37bd267d06c228920365",
+    "tests": "3e6aacef81e59b31bf4032dc806031728646abe459087e9df4a577e423042669",
+    "config": "ede479dcbc742064e07286d0f99c53a60f9b2d2fc3ce7fb72508022b00389290"
+  },
+  "steps": {
+    "M13": {
+      "milestone": "M13",
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 2,
+      "best_passed": 123,
+      "total": 123,
+      "cost_usd": 0.4514,
+      "memory_store": null,
+      "history": [
+        {
+          "attempt": 1,
+          "strategy": "build",
+          "passed": 120,
+          "total": 123,
+          "improved": true,
+          "new_failing": 3,
+          "failing": [
+            "AC-13.4",
+            "AC-13.5",
+            "AC-13.6"
+          ],
+          "regressions": [],
+          "fingerprint": "d0df5a705e183f94ac08d56a1b3193a92d752c94a9916fe66201910e3b9c47d1",
+          "repeat_count": 1,
+          "plateau": 0,
+          "turns": 44,
+          "duration_s": 520,
+          "cost_usd": 0.33931238999999996,
+          "evidence_sha": "9fbb89f3ec21465aa62dde4c43f26a286fba8a40740aca7c58f6b1c901b9a378"
+        },
+        {
+          "attempt": 2,
+          "strategy": "build",
+          "passed": 123,
+          "total": 123,
+          "improved": true,
+          "new_failing": 0,
+          "failing": [],
+          "regressions": [],
+          "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "repeat_count": 1,
+          "plateau": 0,
+          "turns": 19,
+          "duration_s": 139,
+          "cost_usd": 0.11208219000000001,
+          "evidence_sha": "ccbc1a664fa681059b0f367f12244f241254c4aa8e5f824fd94223a4369d4799"
+        }
+      ],
+      "failing_at_end": []
+    },
+    "M14": {
+      "milestone": "M14",
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 2,
+      "best_passed": 129,
+      "total": 129,
+      "cost_usd": 0.0581,
+      "memory_store": null,
+      "history": [
+        {
+          "attempt": 1,
+          "strategy": "build",
+          "passed": 128,
+          "total": 129,
+          "improved": true,
+          "new_failing": 1,
+          "failing": [
+            "AC-14.2"
+          ],
+          "regressions": [],
+          "fingerprint": "e16af262df2088bba84084b755a72d788d9712372716f6eb38185bff6f64d9d1",
+          "repeat_count": 1,
+          "plateau": 0,
+          "turns": 37,
+          "duration_s": 149,
+          "cost_usd": 0.04610183,
+          "evidence_sha": "2a23fabb05275ac98c94c186dbefd50970a737401d2c9523bcff7904cbe6b499"
+        },
+        {
+          "attempt": 2,
+          "strategy": "build",
+          "passed": 129,
+          "total": 129,
+          "improved": true,
+          "new_failing": 0,
+          "failing": [],
+          "regressions": [],
+          "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "repeat_count": 1,
+          "plateau": 0,
+          "turns": 18,
+          "duration_s": 53,
+          "cost_usd": 0.01203301,
+          "evidence_sha": "cc859dbf36fbb166be737e4cd4de8d86929108e693d482f1ca548dbe0e3edd0a"
+        }
+      ],
+      "failing_at_end": []
+    }
+  },
+  "memory": {
+    "store": null,
+    "log": []
+  }
+}

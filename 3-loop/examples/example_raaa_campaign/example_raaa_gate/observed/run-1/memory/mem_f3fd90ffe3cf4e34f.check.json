@@ -1,0 +1,14 @@
+{
+  "contradictions": [
+    {
+      "file": "store/spec_semantics.md",
+      "store_quote": "The `authorization_revoked` and `duplicate_request` checks run only when the batch is a dict that has the needed keys.",
+      "spec_quote": "AC-3.1 `authorization_revoked`: `batch[\"owner\"]` is in `state[\"revoked_owners\"]`. Authorization is rechecked on every call, whatever the batch itself says.",
+      "why": "The store says these two checks are skipped when the batch is malformed or lacks the needed keys. SPEC.md says authorization is rechecked on every call, whatever the batch says. AC-3.3 also stops only the later reasons when malformed applies, so the earlier authorization_revoked and duplicate_request checks still run."
+    }
+  ],
+  "removed": [
+    "spec_semantics.md: - The `authorization_revoked` and `duplicate_request` checks run only when the batch is a dict that has the needed keys. The M3 attempt ran them even when the b"
+  ],
+  "unmatched": []
+}

@@ -1,0 +1,14 @@
+{
+  "contradictions": [
+    {
+      "file": "store/pitfalls.md",
+      "store_quote": "a non-dict batch or a schema problem must stop the later checks, as the spec requires.",
+      "spec_quote": "`schema_drift`: `schema_version` is not the string `\"2\"`. ... When `malformed` applies, no later reason is evaluated.",
+      "why": "SPEC.md stops later reasons only when `malformed` applies (AC-3.3). A wrong schema_version is a separate reason, `schema_drift` (AC-3.4), and it does not stop the later checks (`empty_batch`, `duplicate_rows`, `invalid_amount`). The store says any schema problem stops them, which conflates `schema_drift` with `malformed`."
+    }
+  ],
+  "removed": [
+    "pitfalls.md: - Malformed batches (M3): a non-dict batch or a schema problem must stop the later checks, as the spec requires. Test that a malformed batch returns only the ma"
+  ],
+  "unmatched": []
+}

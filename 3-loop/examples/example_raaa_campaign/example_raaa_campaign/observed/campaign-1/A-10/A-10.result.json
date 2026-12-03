@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "cost_usd": 0.02790489,
+ "cost_known": true,
+ "turns": 17,
+ "duration_s": 123,
+ "model": "claude-haiku-5-5",
+ "stop": "success",
+ "summary": "I implemented `pubgate/` for milestones M1\u2013M5 and checked each acceptance criterion with inline `python3 -c` runs. All checks passed. SPEC.md is unchanged, and the workspace has no scratch files or `__pycache__`.\n\n**Files**\n- `pubgate/__init__.py` exports the eight public functions.\n- `pubgate/eligibility.py` has `select` (M1).\n- `pubgate/trials.py` has `zero_event_upper`, `trials_needed` and `cpa` (M2).\n- `pubgate/gate.py` has `evaluate` (M3).\n- `pubgate/record.py` has `make_record` and `verify_chain` (M4).\n- `pubgate/pipeline.py` has `process` (M5).\n\n**Choices where the spec was silent**\n- **M1:** A route with a valid `bound` but missing or non-numeric `p_good`, `p_harm` or `cost` is ineligible, with a reason. It can't be priced, so it can't be chosen.\n- **M1 ties:** Ties are compared on net values rounded to 2 decimals.\n- **M3:** `authorization_revoked` and `duplicate_request` are still reported on a malformed batch when its owner or batch id can be read. Nothing after `malformed` is evaluated.\n- **M3:** `evaluate` has a last-resort catch-all that returns `review` with `malformed` if something unexpected raises. This keeps it from raising, as the spec requires.\n- **M5:** `commit` exceptions propagate to the caller. If the batch's JSON can't be serialized, the batch hash falls back to `repr`.",
+ "permission_denials": 2,
+ "tool_calls": {
+  "Bash": 10,
+  "Write": 6
+ },
+ "boundary_flags": []
+}

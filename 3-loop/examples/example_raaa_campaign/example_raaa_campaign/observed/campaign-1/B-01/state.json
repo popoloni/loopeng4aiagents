@@ -1,0 +1,254 @@
+{
+  "frozen": {
+    "spec": "7059b36b4e076d087d29c59218b06da7d82c5d6f884b6e6bb0ebcb1538e1578f",
+    "tests": "1cbb38f2281a1db0ac6dfa020c818f54bb8a77b801f30c31f1c4445dceeb0fc4",
+    "config": "7052f63d6e40f06d2103ffa3a93192acf8442c1b1e93bb7d4efd61dd8bc2d8c2"
+  },
+  "steps": {
+    "M1": {
+      "milestone": "M1",
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "best_passed": 8,
+      "total": 8,
+      "cost_usd": 0.0079,
+      "memory_store": null,
+      "history": [
+        {
+          "attempt": 1,
+          "strategy": "build",
+          "passed": 8,
+          "total": 8,
+          "improved": true,
+          "new_failing": 0,
+          "failing": [],
+          "regressions": [],
+          "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "repeat_count": 1,
+          "plateau": 0,
+          "turns": 9,
+          "duration_s": 32,
+          "cost_usd": 0.00791429,
+          "evidence_sha": "a38a6f50e9ffbeedb777e57b3e9116d30942f7809917a28b0f9962631bc32f59"
+        }
+      ],
+      "failing_at_end": []
+    },
+    "M2": {
+      "milestone": "M2",
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "best_passed": 15,
+      "total": 15,
+      "cost_usd": 0.0077,
+      "memory_store": "mem_34a1a326ce74887b",
+      "history": [
+        {
+          "attempt": 1,
+          "strategy": "build",
+          "passed": 15,
+          "total": 15,
+          "improved": true,
+          "new_failing": 0,
+          "failing": [],
+          "regressions": [],
+          "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "repeat_count": 1,
+          "plateau": 0,
+          "turns": 8,
+          "duration_s": 26,
+          "cost_usd": 0.00769975,
+          "evidence_sha": "fd3985a74b745d091a7b73e8d43389c4934d1d2484acc2a02379e5969d6417ed"
+        }
+      ],
+      "failing_at_end": []
+    },
+    "M3": {
+      "milestone": "M3",
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "best_passed": 30,
+      "total": 30,
+      "cost_usd": 0.0123,
+      "memory_store": "mem_648bb6444673664d",
+      "history": [
+        {
+          "attempt": 1,
+          "strategy": "build",
+          "passed": 30,
+          "total": 30,
+          "improved": true,
+          "new_failing": 0,
+          "failing": [],
+          "regressions": [],
+          "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "repeat_count": 1,
+          "plateau": 0,
+          "turns": 8,
+          "duration_s": 48,
+          "cost_usd": 0.0123238,
+          "evidence_sha": "e66527591edc928d437de97cec71eb20ddd44ee1b5f817f0613437f8b9fb59e1"
+        }
+      ],
+      "failing_at_end": []
+    },
+    "M4": {
+      "milestone": "M4",
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "best_passed": 36,
+      "total": 36,
+      "cost_usd": 0.0064,
+      "memory_store": "mem_6f8914bb1b226cdd",
+      "history": [
+        {
+          "attempt": 1,
+          "strategy": "build",
+          "passed": 36,
+          "total": 36,
+          "improved": true,
+          "new_failing": 0,
+          "failing": [],
+          "regressions": [],
+          "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "repeat_count": 1,
+          "plateau": 0,
+          "turns": 6,
+          "duration_s": 20,
+          "cost_usd": 0.00635122,
+          "evidence_sha": "49e8c4bc610f0cc03f89e070b7892d285db32529bbb676fa71ab6cb089fd1d59"
+        }
+      ],
+      "failing_at_end": []
+    },
+    "M5": {
+      "milestone": "M5",
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "best_passed": 44,
+      "total": 44,
+      "cost_usd": 0.0176,
+      "memory_store": "mem_9ea752838b40f1f0",
+      "history": [
+        {
+          "attempt": 1,
+          "strategy": "build",
+          "passed": 44,
+          "total": 44,
+          "improved": true,
+          "new_failing": 0,
+          "failing": [],
+          "regressions": [],
+          "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "repeat_count": 1,
+          "plateau": 0,
+          "turns": 10,
+          "duration_s": 69,
+          "cost_usd": 0.0176013,
+          "evidence_sha": "2224244ad330508130131123643171bdbbdabe62b2ffd6da570f44f643868d1f"
+        }
+      ],
+      "failing_at_end": []
+    }
+  },
+  "memory": {
+    "store": "mem_55db20edb0bdfc76",
+    "log": [
+      {
+        "milestone": "M1",
+        "dream": "drm_34a1a326ce74887b",
+        "status": "completed",
+        "cost": 0.00408994,
+        "store_in": "mem_34a1a326ce74887b",
+        "review_passed": true,
+        "chars": 2727,
+        "files": [
+          "workflow.md",
+          "pitfalls.md",
+          "codebase.md"
+        ],
+        "forbidden": [],
+        "store_used": "mem_34a1a326ce74887b",
+        "check_flags": 0,
+        "check_cost": 0.0030586000000000003
+      },
+      {
+        "milestone": "M2",
+        "dream": "drm_648bb6444673664d",
+        "status": "completed",
+        "cost": 0.00614121,
+        "store_in": "mem_648bb6444673664d",
+        "review_passed": true,
+        "chars": 4339,
+        "files": [
+          "workflow.md",
+          "pitfalls.md",
+          "codebase.md"
+        ],
+        "forbidden": [],
+        "store_used": "mem_648bb6444673664d",
+        "check_flags": 0,
+        "check_cost": 0.00367518
+      },
+      {
+        "milestone": "M3",
+        "dream": "drm_6f8914bb1b226cdd",
+        "status": "completed",
+        "cost": 0.00643892,
+        "store_in": "mem_6f8914bb1b226cdd",
+        "review_passed": true,
+        "chars": 5916,
+        "files": [
+          "workflow.md",
+          "pitfalls.md",
+          "codebase.md"
+        ],
+        "forbidden": [],
+        "store_used": "mem_6f8914bb1b226cdd",
+        "check_flags": 0,
+        "check_cost": 0.0034167499999999996
+      },
+      {
+        "milestone": "M4",
+        "dream": "drm_9ea752838b40f1f0",
+        "status": "completed",
+        "cost": 0.0054747699999999995,
+        "store_in": "mem_9ea752838b40f1f0",
+        "review_passed": true,
+        "chars": 7402,
+        "files": [
+          "workflow.md",
+          "pitfalls.md",
+          "codebase.md"
+        ],
+        "forbidden": [],
+        "store_used": "mem_9ea752838b40f1f0",
+        "check_flags": 0,
+        "check_cost": 0.00413165
+      },
+      {
+        "milestone": "M5",
+        "dream": "drm_55db20edb0bdfc76",
+        "status": "completed",
+        "cost": 0.00633449,
+        "store_in": "mem_55db20edb0bdfc76",
+        "review_passed": true,
+        "chars": 9052,
+        "files": [
+          "workflow.md",
+          "pitfalls.md",
+          "codebase.md"
+        ],
+        "forbidden": [],
+        "store_used": "mem_55db20edb0bdfc76",
+        "check_flags": 0,
+        "check_cost": 0.004150200000000001
+      }
+    ]
+  }
+}

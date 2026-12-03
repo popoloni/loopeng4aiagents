@@ -1,0 +1,16 @@
+{
+ "accepted": 4,
+ "first_try": 4,
+ "reference": 56,
+ "reference_total": 57,
+ "missed": [
+  "G16 batch_id of released as another type"
+ ],
+ "cost_total": 0.0815794,
+ "cost_by": {
+  "attempts": 0.034575959999999996,
+  "dreams": 0.029183559999999997,
+  "checks": 0.01781988
+ },
+ "escalations": 0
+}

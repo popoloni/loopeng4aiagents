@@ -1,0 +1,12 @@
+{
+  "frozen": {
+    "spec": "4e0b6e41067c53c81826527f6cf713f32dbeda6d25ad37bd267d06c228920365",
+    "tests": "3e6aacef81e59b31bf4032dc806031728646abe459087e9df4a577e423042669",
+    "config": "ede479dcbc742064e07286d0f99c53a60f9b2d2fc3ce7fb72508022b00389290"
+  },
+  "steps": {},
+  "memory": {
+    "store": null,
+    "log": []
+  }
+}

@@ -1,0 +1,21 @@
+ARTICLE CLAIMS CHECKED AGAINST THIS RUN
+
+Milestones accepted by the hidden tests: 4/4; first-try: 4; attempts: 4
+Hidden tests passing at acceptance: 34/34
+Escalations to a human: 0
+
+1. Accepted is not the same as correct (Section 5, Table 2)
+   Reference campaign, never shown to the agent: 56/57 cases hold
+     select    10/10
+     evidence  11/11
+     gate      23/24
+     record    12/12
+   MISSED: gate: G16 batch_id of released as another type
+
+2. What a clean campaign proves (Section 9, Equation 7)
+   Not applicable: 1 accepted-but-possibly-wrong case(s) were found, so the zero-event bound does not apply to this campaign.
+   To bound it by 0.1% the article's rule needs 2995 event-free trials.
+
+3. Cost per accepted outcome counts everything (Section 5, Equation 4)
+   Total $0.082: attempts $0.035, dreams $0.029, memory checks $0.018
+   Per accepted milestone: $0.020; share of the cost that is not building: 58%

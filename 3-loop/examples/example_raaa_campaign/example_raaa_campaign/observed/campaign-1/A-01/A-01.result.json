@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "cost_usd": 0.030540350000000004,
+ "cost_known": true,
+ "turns": 15,
+ "duration_s": 132,
+ "model": "claude-haiku-5-5",
+ "stop": "success",
+ "summary": "`pubgate` is implemented in `pubgate/` for milestones M1 through M5. Every acceptance criterion passed an inline `python3 -c` check. The workspace has no scratch files or `__pycache__`, and SPEC.md is unchanged.\n\n**Files**\n- `pubgate/__init__.py` exports `select`, `zero_event_upper`, `trials_needed`, `cpa`, `evaluate`, `make_record`, `verify_chain` and `process`.\n- `routes.py` (M1), `trials.py` (M2), `gate.py` (M3), `record.py` (M4), `pipeline.py` (M5).\n\n**Judgement calls where the spec was open**\n- **M1:** A route only becomes a candidate for `chosen` if its net value can be computed. An eligible route with missing or non-numeric `p_good`, `p_harm` or `cost` stays in `eligible` but cannot be chosen.\n- **M3:** A non-dict `state` is treated as empty. The `evaluate` function falls back to `review` with `malformed` if anything unexpected raises.\n- **M5:** If `get_state()` returns a non-dict, the batch is denied with `state_unavailable`. That fails closed rather than treating the state as empty.\n- **M5 chain:** For a non-dict batch, or one without `batch_id`, `expect` is `{\"batch_id\": None}`, not a bare `None`. The spec says each part is a dict, so I kept it a dict.\n- **M5 result:** `process` returns exactly `results` and `chain`.\n\nI did not write a README beyond the existing one-line file.",
+ "permission_denials": 3,
+ "tool_calls": {
+  "Bash": 8,
+  "Write": 6
+ },
+ "boundary_flags": []
+}

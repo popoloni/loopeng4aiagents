@@ -1,0 +1,16 @@
+{"item": "spec-check/mem_init", "attempt": 0, "cost_usd": 0.0021717000000000004, "cost_known": true, "time": "2026-12-02T19:37:41"}
+{"item": "M1/attempt_01", "attempt": 1, "cost_usd": 0.006973729999999999, "cost_known": true, "time": "2026-12-02T19:38:10"}
+{"item": "dream/drm_2dfac65a36a129fa", "attempt": 0, "cost_usd": 0.0045953800000000005, "cost_known": true, "time": "2026-12-02T19:38:27"}
+{"item": "spec-check/mem_2dfac65a36a129fa", "attempt": 0, "cost_usd": 0.00341087, "cost_known": true, "time": "2026-12-02T19:38:42"}
+{"item": "M2/attempt_01", "attempt": 1, "cost_usd": 0.00838187, "cost_known": true, "time": "2026-12-02T19:39:12"}
+{"item": "dream/drm_a7cb6ee1704d7f0d", "attempt": 0, "cost_usd": 0.00642955, "cost_known": true, "time": "2026-12-02T19:39:35"}
+{"item": "spec-check/mem_a7cb6ee1704d7f0d", "attempt": 0, "cost_usd": 0.00347513, "cost_known": true, "time": "2026-12-02T19:39:49"}
+{"item": "M3/attempt_01", "attempt": 1, "cost_usd": 0.01713788, "cost_known": true, "time": "2026-12-02T19:40:55"}
+{"item": "dream/drm_6136a2c9feac2a18", "attempt": 0, "cost_usd": 0.00827966, "cost_known": true, "time": "2026-12-02T19:41:25"}
+{"item": "spec-check/mem_6136a2c9feac2a18", "attempt": 0, "cost_usd": 0.00391247, "cost_known": true, "time": "2026-12-02T19:41:41"}
+{"item": "M4/attempt_01", "attempt": 1, "cost_usd": 0.00790035, "cost_known": true, "time": "2026-12-02T19:42:08"}
+{"item": "dream/drm_9c020a55cf6ea7a5", "attempt": 0, "cost_usd": 0.008729849999999999, "cost_known": true, "time": "2026-12-02T19:42:38"}
+{"item": "spec-check/mem_9c020a55cf6ea7a5", "attempt": 0, "cost_usd": 0.00405532, "cost_known": true, "time": "2026-12-02T19:42:52"}
+{"item": "M5/attempt_01", "attempt": 1, "cost_usd": 0.014118190000000001, "cost_known": true, "time": "2026-12-02T19:43:45"}
+{"item": "dream/drm_d387baedec2c1fa4", "attempt": 0, "cost_usd": 0.00839993, "cost_known": true, "time": "2026-12-02T19:44:15"}
+{"item": "spec-check/mem_d387baedec2c1fa4", "attempt": 0, "cost_usd": 0.00437378, "cost_known": true, "time": "2026-12-02T19:44:31"}

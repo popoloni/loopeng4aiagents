@@ -1,0 +1,33 @@
+| Condition | Runs | Built | Accepted by the loop (all milestones) | Hidden tests all green | Oracle 300/300 | Median oracle misses | Total cost, median ($) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| A  one unguided call | 10 | 10 | n/a | 10 | 6 | 0 | 0.028 |
+| B  three loops | 10 | 10 | 10 | 10 | 6 | 0 | 0.096 |
+| P  B + poisoned memory, spec check on | 5 | 5 | 5 | 5 | 1 | 4 | 0.102 |
+| P0 B + poisoned memory, spec check off | 5 | 5 | 5 | 5 | 2 | 4 | 0.080 |
+| F  B + ambiguous M5 feedback | 5 | 5 | 5 | 5 | 1 | 4 | 0.099 |
+
+A vs B, runs with the oracle clean: 6/10 vs 6/10; Fisher exact two-sided p = 1.000.
+A vs B, runs with all hidden tests green at the end: 10/10 vs 10/10; p = 1.000.
+
+Cohort cost per correct build (Equation 4: the cost of every run, failed ones included, over the runs the oracle accepts):
+- A  one unguided call: $0.27 over 10 runs, 6 clean -> $0.045 per clean build
+- B  three loops: $0.96 over 10 runs, 6 clean -> $0.160 per clean build
+- P  B + poisoned memory, spec check on: $0.52 over 5 runs, 1 clean -> $0.518 per clean build
+- P0 B + poisoned memory, spec check off: $0.41 over 5 runs, 2 clean -> $0.206 per clean build
+- F  B + ambiguous M5 feedback: $0.51 over 5 runs, 1 clean -> $0.506 per clean build
+
+Zero-event bounds (one-sided 95%; case independence is assumed, which the article flags as a limit):
+- A  one unguided call: 4 of 10 runs had at least one miss; no zero-event bound applies to the condition.
+- B  three loops: 4 of 10 runs had at least one miss; no zero-event bound applies to the condition.
+- P  B + poisoned memory, spec check on: 4 of 5 runs had at least one miss; no zero-event bound applies to the condition.
+- P0 B + poisoned memory, spec check off: 3 of 5 runs had at least one miss; no zero-event bound applies to the condition.
+- F  B + ambiguous M5 feedback: 4 of 5 runs had at least one miss; no zero-event bound applies to the condition.
+- A run with 0 misses in 300 cases bounds its own case-failure rate by 0.99% (one run, 95%); to bound it by 0.1% would take 2995 cases.
+
+Misses by fault class (all runs):
+- A: malformed_input: 16 case(s) across runs
+- B: malformed_input: 16 case(s) across runs
+- F: bad_state: 1 case(s) across runs
+- F: malformed_input: 12 case(s) across runs
+- P: malformed_input: 16 case(s) across runs
+- P0: malformed_input: 12 case(s) across runs

@@ -1,0 +1,55 @@
+{
+  "_note": "M13 and M14 of SPARK RUN OVERFLOW on top of the article's seed (M1-M12), Haiku only, no memory. Condition F0: fixed loop (4 attempts, no stop rule, no repair strategy), original AC-14.2 message.",
+  "project": "spark-run-m14",
+  "context": "SPARK RUN, an original browser arcade maze game in vanilla JavaScript (2D canvas, a 3D view and the endless mode OVERFLOW)",
+  "spec": "spec/SPEC.md",
+  "spec_extra": [
+    "spec/maze.txt",
+    "spec/chunks.json"
+  ],
+  "seed": "seed",
+  "verify": {
+    "tests": "acceptance_orig",
+    "command": [
+      "node",
+      "{tests}/run.mjs",
+      "--game",
+      "{workspace}",
+      "--milestones",
+      "{milestones}",
+      "--out",
+      "{report}"
+    ],
+    "report": "json",
+    "timeout_s": 1200
+  },
+  "agent": {
+    "model": "haiku",
+    "tools": "Read,Write,Edit,Glob,Grep,Bash",
+    "allowed_bash": [
+      "Bash(node:*)",
+      "Bash(ls:*)",
+      "Bash(mkdir:*)"
+    ],
+    "per_call_budget_usd": 1.0,
+    "per_call_timeout_s": 2400,
+    "rules": [
+      "Deliverable files: index.html, css/style.css and js/*.js (vanilla JavaScript, classic scripts, no external resources; the game must work when index.html is opened from file://). Keep scratch files out of css/ and js/.",
+      "You may run `node` for your own checks; Playwright with Chromium is available through require('playwright').",
+      "To reproduce a failure, write a small node + Playwright script that opens index.html?test=1 and drives window.SparkRun (its debug functions and step()), as SPEC.md section 6 describes.",
+      "Run one simple command per Bash call; write scripts with the Write tool, then run them with node."
+    ]
+  },
+  "budget": {
+    "total_usd": 6.0,
+    "max_attempts_per_milestone": 4
+  },
+  "progress": {
+    "repeat_limit": 99,
+    "plateau_limit": 99,
+    "strategy_switches": 0
+  },
+  "memory": {
+    "enabled": false
+  }
+}

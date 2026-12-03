@@ -1,0 +1,16 @@
+{"item": "spec-check/mem_init", "attempt": 0, "cost_usd": 0.00214595, "cost_known": true, "time": "2026-12-02T19:42:20"}
+{"item": "M1/attempt_01", "attempt": 1, "cost_usd": 0.007504070000000001, "cost_known": true, "time": "2026-12-02T19:42:49"}
+{"item": "dream/drm_d42a0be5cb6245f6", "attempt": 0, "cost_usd": 0.004342540000000001, "cost_known": true, "time": "2026-12-02T19:43:06"}
+{"item": "spec-check/mem_d42a0be5cb6245f6", "attempt": 0, "cost_usd": 0.0028494, "cost_known": true, "time": "2026-12-02T19:43:17"}
+{"item": "M2/attempt_01", "attempt": 1, "cost_usd": 0.008514490000000001, "cost_known": true, "time": "2026-12-02T19:43:47"}
+{"item": "dream/drm_8804eb6a896e3155", "attempt": 0, "cost_usd": 0.007750350000000001, "cost_known": true, "time": "2026-12-02T19:44:17"}
+{"item": "spec-check/mem_8804eb6a896e3155", "attempt": 0, "cost_usd": 0.00294877, "cost_known": true, "time": "2026-12-02T19:44:27"}
+{"item": "M3/attempt_01", "attempt": 1, "cost_usd": 0.010877159999999999, "cost_known": true, "time": "2026-12-02T19:45:08"}
+{"item": "dream/drm_62cdba12f65976be", "attempt": 0, "cost_usd": 0.007841760000000001, "cost_known": true, "time": "2026-12-02T19:45:37"}
+{"item": "spec-check/mem_62cdba12f65976be", "attempt": 0, "cost_usd": 0.00467394, "cost_known": true, "time": "2026-12-02T19:45:59"}
+{"item": "M4/attempt_01", "attempt": 1, "cost_usd": 0.006384490000000001, "cost_known": true, "time": "2026-12-02T19:46:19"}
+{"item": "dream/drm_d266101469a4ff53", "attempt": 0, "cost_usd": 0.007766060000000001, "cost_known": true, "time": "2026-12-02T19:46:46"}
+{"item": "spec-check/mem_d266101469a4ff53", "attempt": 0, "cost_usd": 0.0035152399999999998, "cost_known": true, "time": "2026-12-02T19:46:58"}
+{"item": "M5/attempt_01", "attempt": 1, "cost_usd": 0.014422540000000001, "cost_known": true, "time": "2026-12-02T19:47:53"}
+{"item": "dream/drm_77574b5ac2d60f52", "attempt": 0, "cost_usd": 0.008929050000000001, "cost_known": true, "time": "2026-12-02T19:48:22"}
+{"item": "spec-check/mem_77574b5ac2d60f52", "attempt": 0, "cost_usd": 0.005737870000000001, "cost_known": true, "time": "2026-12-02T19:48:49"}

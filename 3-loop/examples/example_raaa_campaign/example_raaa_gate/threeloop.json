@@ -1,0 +1,46 @@
+{
+  "_note": "Example project for the generic three-loop controller. Paths are relative to this file.",
+  "project": "pubgate",
+  "context": "pubgate, a small Python library for the risk-adjusted autonomy decision procedure",
+  "spec": "SPEC.md",
+  "seed": "seed",
+  "verify": {
+    "tests": "hidden_tests",
+    "command": [
+      "{python}",
+      "{unittest_runner}",
+      "--tests",
+      "{tests}",
+      "--out",
+      "{report}"
+    ],
+    "report": "junit",
+    "milestone_from": "(?i)test_(m\\d+)_",
+    "timeout_s": 120
+  },
+  "agent": {
+    "model": "haiku",
+    "allowed_bash": [
+      "Bash(python3:*)",
+      "Bash(ls:*)",
+      "Bash(mkdir:*)"
+    ],
+    "per_call_budget_usd": 0.5,
+    "per_call_timeout_s": 900,
+    "rules": [
+      "The deliverable is the pubgate/ package (plus an optional README.md). Use only the Python standard library.",
+      "Check your work with python3 -c '...'; do not leave scratch files in the workspace."
+    ]
+  },
+  "budget": {
+    "total_usd": 3.0,
+    "max_attempts_per_milestone": 4
+  },
+  "memory": {
+    "enabled": true,
+    "model": "haiku",
+    "dream_budget_usd": 0.5,
+    "spec_check": true,
+    "check_budget_usd": 0.3
+  }
+}

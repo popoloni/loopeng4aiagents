@@ -1,0 +1,73 @@
+{
+  "frozen": {
+    "spec": "4e0b6e41067c53c81826527f6cf713f32dbeda6d25ad37bd267d06c228920365",
+    "tests": "bb17452cc8d0b45971baf1298fbd505baf53f2eeca097525ed9bf1916ac7c2f3",
+    "config": "d1f5cc505a0a74fecf1f808a04a72fbe0a022a2c4e1e54301d412945c78e1eb4"
+  },
+  "steps": {
+    "M13": {
+      "milestone": "M13",
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "best_passed": 123,
+      "total": 123,
+      "cost_usd": 0.2701,
+      "memory_store": null,
+      "history": [
+        {
+          "attempt": 1,
+          "strategy": "build",
+          "passed": 123,
+          "total": 123,
+          "improved": true,
+          "new_failing": 0,
+          "failing": [],
+          "regressions": [],
+          "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "repeat_count": 1,
+          "plateau": 0,
+          "turns": 44,
+          "duration_s": 388,
+          "cost_usd": 0.27005203000000005,
+          "evidence_sha": "ccbc1a664fa681059b0f367f12244f241254c4aa8e5f824fd94223a4369d4799"
+        }
+      ],
+      "failing_at_end": []
+    },
+    "M14": {
+      "milestone": "M14",
+      "status": "accepted",
+      "reason": "all_tests_passed",
+      "attempts": 1,
+      "best_passed": 129,
+      "total": 129,
+      "cost_usd": 0.0296,
+      "memory_store": null,
+      "history": [
+        {
+          "attempt": 1,
+          "strategy": "build",
+          "passed": 129,
+          "total": 129,
+          "improved": true,
+          "new_failing": 0,
+          "failing": [],
+          "regressions": [],
+          "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "repeat_count": 1,
+          "plateau": 0,
+          "turns": 29,
+          "duration_s": 113,
+          "cost_usd": 0.029569310000000005,
+          "evidence_sha": "cc859dbf36fbb166be737e4cd4de8d86929108e693d482f1ca548dbe0e3edd0a"
+        }
+      ],
+      "failing_at_end": []
+    }
+  },
+  "memory": {
+    "store": null,
+    "log": []
+  }
+}

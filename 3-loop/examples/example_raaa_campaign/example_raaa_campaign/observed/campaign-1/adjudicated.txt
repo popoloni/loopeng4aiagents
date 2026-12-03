@@ -1,0 +1,7 @@
+| Condition | Runs | Clean, strict (300 cases) | Clean, disputed removed (296 cases) | Misses left after adjudication |
+| --- | ---: | ---: | ---: | --- |
+| A | 10 | 6 | 10 | none |
+| B | 10 | 6 | 10 | none |
+| P | 5 | 1 | 5 | none |
+| P0 | 5 | 2 | 5 | none |
+| F | 5 | 1 | 4 | F-04: evaluate bad_state #2 |

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SPARK RUN</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/sim.js" defer></script>
+  <script src="js/audio.js" defer></script>
+  <script src="js/render.js" defer></script>
+  <script src="js/view3d.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div id="app">
+    <header class="hud" id="hud">
+      <div class="hud-item"><span class="hud-label">SCORE</span><span id="score" class="hud-value">0</span></div>
+      <div class="hud-item"><span class="hud-label">HIGH</span><span id="high-score" class="hud-value">0</span></div>
+      <div class="hud-item"><span class="hud-label">LEVEL</span><span id="level" class="hud-value">1</span></div>
+      <div class="hud-item"><span class="hud-label">LIVES</span><span id="lives" class="lives" data-lives="3" aria-label="3 lives"></span></div>
+    </header>
+    <main id="stage">
+      <canvas id="game" role="img" aria-label="SPARK RUN maze: Spark collects bits while four drones chase it" width="270" height="290"></canvas>
+      <canvas id="view3d" role="img" aria-label="SPARK RUN 3D view: the maze seen from Spark's camera" width="270" height="290" hidden></canvas>
+      <div id="overlay" class="overlay"></div>
+    </main>
+    <div class="controls" id="controls">
+      <button id="pause" type="button" aria-pressed="false" aria-label="Pause">Pause (P)</button>
+      <button id="mute" type="button" aria-pressed="false" aria-label="Mute sound">Mute (M)</button>
+      <button id="view-toggle" type="button" aria-pressed="false">3D view (V)</button>
+      <button id="camera-cycle" type="button" data-camera="chase">Camera: chase (C)</button>
+    </div>
+    <div id="dpad" aria-label="Direction pad">
+      <button type="button" data-dir="up" aria-label="Up" class="dp-up">&#9650;</button>
+      <button type="button" data-dir="left" aria-label="Left" class="dp-left">&#9664;</button>
+      <button type="button" data-dir="right" aria-label="Right" class="dp-right">&#9654;</button>
+      <button type="button" data-dir="down" aria-label="Down" class="dp-down">&#9660;</button>
+    </div>
+    <div id="announcer" class="sr-only" aria-live="polite"></div>
+  </div>
+</body>
+</html>

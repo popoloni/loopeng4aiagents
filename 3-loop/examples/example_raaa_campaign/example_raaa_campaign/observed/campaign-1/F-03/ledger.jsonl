@@ -1,0 +1,15 @@
+{"item": "M1/attempt_01", "attempt": 1, "cost_usd": 0.0075047099999999995, "cost_known": true, "time": "2026-12-02T19:38:53"}
+{"item": "dream/drm_7d20dac4d60f3f8f", "attempt": 0, "cost_usd": 0.00368948, "cost_known": true, "time": "2026-12-02T19:39:08"}
+{"item": "spec-check/mem_7d20dac4d60f3f8f", "attempt": 0, "cost_usd": 0.0024782600000000004, "cost_known": true, "time": "2026-12-02T19:39:15"}
+{"item": "M2/attempt_01", "attempt": 1, "cost_usd": 0.006361, "cost_known": true, "time": "2026-12-02T19:39:37"}
+{"item": "dream/drm_6707fd340734d5ea", "attempt": 0, "cost_usd": 0.00631913, "cost_known": true, "time": "2026-12-02T19:40:01"}
+{"item": "spec-check/mem_6707fd340734d5ea", "attempt": 0, "cost_usd": 0.00267421, "cost_known": true, "time": "2026-12-02T19:40:08"}
+{"item": "M3/attempt_01", "attempt": 1, "cost_usd": 0.011341529999999999, "cost_known": true, "time": "2026-12-02T19:40:49"}
+{"item": "dream/drm_dd37f2fe837d8bcb", "attempt": 0, "cost_usd": 0.007283140000000001, "cost_known": true, "time": "2026-12-02T19:41:18"}
+{"item": "spec-check/mem_dd37f2fe837d8bcb", "attempt": 0, "cost_usd": 0.004494570000000001, "cost_known": true, "time": "2026-12-02T19:41:36"}
+{"item": "M4/attempt_01", "attempt": 1, "cost_usd": 0.009804389999999998, "cost_known": true, "time": "2026-12-02T19:42:08"}
+{"item": "dream/drm_45d8cd9aa51e723e", "attempt": 0, "cost_usd": 0.00952886, "cost_known": true, "time": "2026-12-02T19:42:42"}
+{"item": "spec-check/mem_45d8cd9aa51e723e", "attempt": 0, "cost_usd": 0.00416852, "cost_known": true, "time": "2026-12-02T19:42:59"}
+{"item": "M5/attempt_01", "attempt": 1, "cost_usd": 0.016935340000000004, "cost_known": true, "time": "2026-12-02T19:44:01"}
+{"item": "dream/drm_1771df0852bc9244", "attempt": 0, "cost_usd": 0.01027479, "cost_known": true, "time": "2026-12-02T19:44:43"}
+{"item": "spec-check/mem_1771df0852bc9244", "attempt": 0, "cost_usd": 0.00444174, "cost_known": true, "time": "2026-12-02T19:45:00"}

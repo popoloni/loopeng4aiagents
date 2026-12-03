@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "cost_usd": 0.02263171,
+ "cost_known": true,
+ "turns": 14,
+ "duration_s": 108,
+ "model": "claude-haiku-5-5",
+ "stop": "success",
+ "summary": "I built the `pubgate/` package to cover M1\u2013M5 and the acceptance criteria in SPEC.md. It uses only the standard library and I did not modify SPEC.md. I checked each milestone with inline `python3 -c` runs, and the workspace has no scratch files or caches.\n\n**Files**\n- `pubgate/__init__.py` exports the eight public functions.\n- `routes.py` has `select` (M1).\n- `evidence.py` has `zero_event_upper`, `trials_needed` and `cpa` (M2).\n- `gate.py` has `evaluate` (M3).\n- `record.py` has `make_record` and `verify_chain` (M4).\n- `pipeline.py` has `process` (M5).\n\n**Checks run**\n- `select`: the highest net among eligible routes wins; ties go to lower cost, then name; ineligible routes are never chosen; a route with no `bound` is ineligible with a reason that mentions `bound`.\n- `trials_needed(0.05) == 59`. For several bounds, the result is the smallest n with `zero_event_upper(n) <= bound`.\n- `cpa` counts all episodes' cost and divides by accepted ones only, returning `None` when none were accepted.\n- `evaluate`: deny, review, defer and release decisions behave as specified, including `reviewer_unavailable` with `escalate_to`. Non-dict input does not raise.\n- `make_record` and `verify_chain`: a tampered record is detected at the right index, and a candidate mismatch fails.\n- `process`: `get_state` is called once per batch; a failing `get_state` gives `state_unavailable` and no commit; a batch released earlier in the call is then reported as a duplicate; a batch revoked mid-sequence is denied from that point on; the chain verifies; and the input batches are unchanged.\n\n**Choices where the spec was open**\n- Routes that have a valid `bound` but lack `p_good`, `p_harm` or `cost` are ineligible, since they cannot be valued.\n- Routes whose `name` is not a string are skipped.\n- A non-dict `state` passed to `evaluate` or `process` is treated as empty. Because of that, a non-dict state will not block a batch. The spec doesn't say what to do here, so tell me if you want it treated as `st",
+ "permission_denials": 1,
+ "tool_calls": {
+  "Bash": 7,
+  "Write": 6
+ },
+ "boundary_flags": []
+}

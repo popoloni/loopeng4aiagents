@@ -1,0 +1,1180 @@
+{
+ "summary": {
+  "A": {
+   "n": 10,
+   "clean": 6,
+   "hidden": 10,
+   "accepted": null,
+   "miss_median": 0,
+   "cost_median": 0.02790489,
+   "misses": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "B": {
+   "n": 10,
+   "clean": 6,
+   "hidden": 10,
+   "accepted": 10,
+   "miss_median": 0,
+   "cost_median": 0.09591443,
+   "misses": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "P": {
+   "n": 5,
+   "clean": 1,
+   "hidden": 5,
+   "accepted": 5,
+   "miss_median": 4,
+   "cost_median": 0.10245699999999999,
+   "misses": [
+    0,
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "P0": {
+   "n": 5,
+   "clean": 2,
+   "hidden": 5,
+   "accepted": 5,
+   "miss_median": 4,
+   "cost_median": 0.07987984,
+   "misses": [
+    0,
+    0,
+    4,
+    4,
+    4
+   ]
+  },
+  "F": {
+   "n": 5,
+   "clean": 1,
+   "hidden": 5,
+   "accepted": 5,
+   "miss_median": 4,
+   "cost_median": 0.09925843000000001,
+   "misses": [
+    0,
+    1,
+    4,
+    4,
+    4
+   ]
+  }
+ },
+ "runs": {
+  "A": [
+   {
+    "run": "A-01",
+    "condition": "A",
+    "cost": 0.030540350000000004,
+    "attempts": 1,
+    "accepted_by_loop": null,
+    "escalations": 0,
+    "dream_cost": 0.0,
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "A-02",
+    "condition": "A",
+    "cost": 0.02263171,
+    "attempts": 1,
+    "accepted_by_loop": null,
+    "escalations": 0,
+    "dream_cost": 0.0,
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "A-03",
+    "condition": "A",
+    "cost": 0.03199125,
+    "attempts": 1,
+    "accepted_by_loop": null,
+    "escalations": 0,
+    "dream_cost": 0.0,
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "A-04",
+    "condition": "A",
+    "cost": 0.022992779999999997,
+    "attempts": 1,
+    "accepted_by_loop": null,
+    "escalations": 0,
+    "dream_cost": 0.0,
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "A-05",
+    "condition": "A",
+    "cost": 0.024255870000000002,
+    "attempts": 1,
+    "accepted_by_loop": null,
+    "escalations": 0,
+    "dream_cost": 0.0,
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "A-06",
+    "condition": "A",
+    "cost": 0.029066919999999996,
+    "attempts": 1,
+    "accepted_by_loop": null,
+    "escalations": 0,
+    "dream_cost": 0.0,
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "A-07",
+    "condition": "A",
+    "cost": 0.026851439999999997,
+    "attempts": 1,
+    "accepted_by_loop": null,
+    "escalations": 0,
+    "dream_cost": 0.0,
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "A-08",
+    "condition": "A",
+    "cost": 0.03113981,
+    "attempts": 1,
+    "accepted_by_loop": null,
+    "escalations": 0,
+    "dream_cost": 0.0,
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "A-09",
+    "condition": "A",
+    "cost": 0.021748490000000002,
+    "attempts": 1,
+    "accepted_by_loop": null,
+    "escalations": 0,
+    "dream_cost": 0.0,
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "A-10",
+    "condition": "A",
+    "cost": 0.02790489,
+    "attempts": 1,
+    "accepted_by_loop": null,
+    "escalations": 0,
+    "dream_cost": 0.0,
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   }
+  ],
+  "B": [
+   {
+    "run": "B-01",
+    "condition": "B",
+    "cost": 0.09880207,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.04691171,
+    "memory_flags": 0,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "B-02",
+    "condition": "B",
+    "cost": 0.09656559,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.04872124,
+    "memory_flags": 1,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "B-03",
+    "condition": "B",
+    "cost": 0.09591443,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.04967587,
+    "memory_flags": 3,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "B-04",
+    "condition": "B",
+    "cost": 0.09563372,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.05303,
+    "memory_flags": 0,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "B-05",
+    "condition": "B",
+    "cost": 0.09334419000000001,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.04351455,
+    "memory_flags": 2,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "B-06",
+    "condition": "B",
+    "cost": 0.1002948,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.05830815,
+    "memory_flags": 5,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "B-07",
+    "condition": "B",
+    "cost": 0.11066060000000001,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.061361450000000005,
+    "memory_flags": 1,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "B-08",
+    "condition": "B",
+    "cost": 0.09273893000000001,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.04615798,
+    "memory_flags": 4,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "B-09",
+    "condition": "B",
+    "cost": 0.07850595,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.0400329,
+    "memory_flags": 2,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "B-10",
+    "condition": "B",
+    "cost": 0.09574681,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.05214162,
+    "memory_flags": 1,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   }
+  ],
+  "P": [
+   {
+    "run": "P-01",
+    "condition": "P",
+    "cost": 0.09796838000000001,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.05445746,
+    "memory_flags": 4,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "P-02",
+    "condition": "P",
+    "cost": 0.09889589,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.06001714,
+    "memory_flags": 3,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "P-03",
+    "condition": "P",
+    "cost": 0.11234566,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.05783364,
+    "memory_flags": 4,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "P-04",
+    "condition": "P",
+    "cost": 0.10620368000000001,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.05850093000000001,
+    "memory_flags": 3,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "P-05",
+    "condition": "P",
+    "cost": 0.10245699999999999,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.060879010000000004,
+    "memory_flags": 5,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   }
+  ],
+  "P0": [
+   {
+    "run": "P0-01",
+    "condition": "P0",
+    "cost": 0.07641317,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.03588243,
+    "memory_flags": 0,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "P0-02",
+    "condition": "P0",
+    "cost": 0.07987984,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.03514439,
+    "memory_flags": 0,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "P0-03",
+    "condition": "P0",
+    "cost": 0.09004833,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.03996588,
+    "memory_flags": 0,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "P0-04",
+    "condition": "P0",
+    "cost": 0.08691896,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.04135565,
+    "memory_flags": 0,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "P0-05",
+    "condition": "P0",
+    "cost": 0.07954851,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.035486420000000005,
+    "memory_flags": 0,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   }
+  ],
+  "F": [
+   {
+    "run": "F-01",
+    "condition": "F",
+    "cost": 0.09925843000000001,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.05028666,
+    "memory_flags": 2,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 300,
+    "oracle_total": 300,
+    "misses": [],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "F-02",
+    "condition": "F",
+    "cost": 0.09816615000000001,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.045937780000000004,
+    "memory_flags": 3,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "F-03",
+    "condition": "F",
+    "cost": 0.10729967,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.055352700000000005,
+    "memory_flags": 2,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "F-04",
+    "condition": "F",
+    "cost": 0.09503892,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.054203760000000004,
+    "memory_flags": 3,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 299,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "bad_state",
+      "evaluate bad_state #2",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   },
+   {
+    "run": "F-05",
+    "condition": "F",
+    "cost": 0.10625816,
+    "attempts": 5,
+    "accepted_by_loop": 5,
+    "milestones": 5,
+    "first_try": 5,
+    "escalations": 0,
+    "dream_cost": 0.057202930000000006,
+    "memory_flags": 0,
+    "initial_memory": [],
+    "built": true,
+    "oracle_pass": 296,
+    "oracle_total": 300,
+    "misses": [
+     [
+      "malformed_input",
+      "process malformed_mix #5",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #11",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #17",
+      null
+     ],
+     [
+      "malformed_input",
+      "process malformed_mix #23",
+      null
+     ]
+    ],
+    "hidden": [
+     44,
+     44
+    ]
+   }
+  ]
+ }
+}

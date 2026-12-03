@@ -1,0 +1,22 @@
+condition                                   n  clean  clean*  first-try  escalated  M14 attempts(mean)  cost(total)  oracle miss runs
+F0 fixed loop, original message              5     5      5         0          0                1.40        1.67  0
+F1 adaptive loop, original message           5     5      5         0          0                1.80        2.16  0
+F2 adaptive loop, decision-relevant message  5     5      5         1          0                1.20        1.74  0
+clean F1 5/5 vs F2 5/5: Fisher two-sided p = 1.000
+clean F0 5/5 vs F2 5/5: Fisher two-sided p = 1.000
+clean F0 5/5 vs F1 5/5: Fisher two-sided p = 1.000
+F0 F0-01 attempts {'M13': 2, 'M14': 3} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.43
+F0 F0-02 attempts {'M13': 2, 'M14': 1} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.30
+F0 F0-03 attempts {'M13': 2, 'M14': 1} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.35
+F0 F0-04 attempts {'M13': 2, 'M14': 1} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.28
+F0 F0-05 attempts {'M13': 2, 'M14': 1} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.30
+F1 F1-01 attempts {'M13': 2, 'M14': 2} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.51
+F1 F1-02 attempts {'M13': 2, 'M14': 1} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.46
+F1 F1-03 attempts {'M13': 2, 'M14': 2} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.45
+F1 F1-04 attempts {'M13': 2, 'M14': 1} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.32
+F1 F1-05 attempts {'M13': 2, 'M14': 3} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.42
+F2 F2-01 attempts {'M13': 2, 'M14': 1} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.48
+F2 F2-02 attempts {'M13': 2, 'M14': 1} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.28
+F2 F2-03 attempts {'M13': 2, 'M14': 1} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.35
+F2 F2-04 attempts {'M13': 1, 'M14': 1} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.30
+F2 F2-05 attempts {'M13': 2, 'M14': 2} {'M13': 'accepted', 'M14': 'accepted'} acc 129 / 129 [] oracle 94 / 94 [] $0.33

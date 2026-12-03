@@ -1,0 +1,476 @@
+{
+ "passed": 94,
+ "total": 94,
+ "cases": [
+  {
+   "group": "A chunk sequence",
+   "case": "seed 2",
+   "ok": true
+  },
+  {
+   "group": "A chunk sequence",
+   "case": "seed 3",
+   "ok": true
+  },
+  {
+   "group": "A chunk sequence",
+   "case": "seed 4",
+   "ok": true
+  },
+  {
+   "group": "A chunk sequence",
+   "case": "seed 6",
+   "ok": true
+  },
+  {
+   "group": "A chunk sequence",
+   "case": "seed 8",
+   "ok": true
+  },
+  {
+   "group": "A chunk sequence",
+   "case": "seed 10",
+   "ok": true
+  },
+  {
+   "group": "A chunk sequence",
+   "case": "seed 11",
+   "ok": true
+  },
+  {
+   "group": "A chunk sequence",
+   "case": "seed 13",
+   "ok": true
+  },
+  {
+   "group": "A chunk sequence",
+   "case": "seed 17",
+   "ok": true
+  },
+  {
+   "group": "A chunk sequence",
+   "case": "seed 21",
+   "ok": true
+  },
+  {
+   "group": "A chunk sequence",
+   "case": "seed 100",
+   "ok": true
+  },
+  {
+   "group": "A chunk sequence",
+   "case": "seed 31337",
+   "ok": true
+  },
+  {
+   "group": "B tiles",
+   "case": "seed 2",
+   "ok": true
+  },
+  {
+   "group": "B tiles",
+   "case": "seed 3",
+   "ok": true
+  },
+  {
+   "group": "B tiles",
+   "case": "seed 8",
+   "ok": true
+  },
+  {
+   "group": "B tiles",
+   "case": "seed 13",
+   "ok": true
+  },
+  {
+   "group": "B tiles",
+   "case": "seed 100",
+   "ok": true
+  },
+  {
+   "group": "B tiles",
+   "case": "seed 31337",
+   "ok": true
+  },
+  {
+   "group": "C tileAt null",
+   "case": "row below the world (y = 1)",
+   "ok": true
+  },
+  {
+   "group": "C tileAt null",
+   "case": "x = -1",
+   "ok": true
+  },
+  {
+   "group": "C tileAt null",
+   "case": "x = 27",
+   "ok": true
+  },
+  {
+   "group": "C tileAt null",
+   "case": "row beyond topRow",
+   "ok": true
+  },
+  {
+   "group": "C tileAt null",
+   "case": "row far north",
+   "ok": true
+  },
+  {
+   "group": "C tileAt null",
+   "case": "classic game",
+   "ok": true
+  },
+  {
+   "group": "D initial state",
+   "case": "endless fields, seed 4",
+   "ok": true
+  },
+  {
+   "group": "D initial state",
+   "case": "endless fields, seed 21",
+   "ok": true
+  },
+  {
+   "group": "D initial state",
+   "case": "endless fields, seed 77",
+   "ok": true
+  },
+  {
+   "group": "D initial state",
+   "case": "classic reset after endless, seed 4",
+   "ok": true
+  },
+  {
+   "group": "D initial state",
+   "case": "classic reset after endless, seed 21",
+   "ok": true
+  },
+  {
+   "group": "D initial state",
+   "case": "classic reset after endless, seed 77",
+   "ok": true
+  },
+  {
+   "group": "E determinism",
+   "case": "same seed and inputs, seed 5",
+   "ok": true
+  },
+  {
+   "group": "E determinism",
+   "case": "same seed and inputs, seed 14",
+   "ok": true
+  },
+  {
+   "group": "E determinism",
+   "case": "same seed and inputs, seed 99",
+   "ok": true
+  },
+  {
+   "group": "E determinism",
+   "case": "different seeds 1 and 2 give different worlds",
+   "ok": true
+  },
+  {
+   "group": "E determinism",
+   "case": "different seeds 3 and 4 give different worlds",
+   "ok": true
+  },
+  {
+   "group": "E determinism",
+   "case": "different seeds 10 and 11 give different worlds",
+   "ok": true
+  },
+  {
+   "group": "F spark",
+   "case": "moves north at 7.5 tiles/s: 1 tile in 8 ticks",
+   "ok": true
+  },
+  {
+   "group": "F spark",
+   "case": "speed reports 7.5 while moving",
+   "ok": true
+  },
+  {
+   "group": "G glitch start",
+   "case": "starts at 6, speed 2",
+   "ok": true
+  },
+  {
+   "group": "G glitch start",
+   "case": "does not move in ready",
+   "ok": true
+  },
+  {
+   "group": "G glitch start",
+   "case": "does not move in paused",
+   "ok": true
+  },
+  {
+   "group": "G glitch start",
+   "case": "moves 2 tiles in the first 60 playing ticks",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 1",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 2",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 60",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 599",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 600",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 601",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 602",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 1199",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 1200",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 1201",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 1800",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 1801",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 2399",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 2400",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 2401",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 3000",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 4800",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 4801",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 7200",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 9000",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 9599",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 9600",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 9601",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 10200",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "speed reported on playing tick 10201",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "glitchY after 600 playing ticks",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "glitchY after 1200 playing ticks",
+   "ok": true
+  },
+  {
+   "group": "H speed schedule",
+   "case": "glitchY after 3000 playing ticks",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "x3 after 0 playing ticks",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "x3 after 600 playing ticks",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "x3 after 1200 playing ticks",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "x3 after 2400 playing ticks",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "x3 after 9600 playing ticks",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "x3 after 12000 playing ticks",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "no catch-up 19 rows behind Spark after 0 ticks",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "no catch-up 19 rows behind Spark after 600 ticks",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "no catch-up 19 rows behind Spark after 2400 ticks",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "x3 when Spark is 21 rows ahead",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "x3 when Spark is 22 rows ahead",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "movement in one catch-up tick is speed / 60",
+   "ok": true
+  },
+  {
+   "group": "I catch-up",
+   "case": "catch-up ends when Spark is less than 20 rows ahead",
+   "ok": true
+  },
+  {
+   "group": "J glitch kills",
+   "case": "death event with cause glitch, even when invulnerable",
+   "ok": true
+  },
+  {
+   "group": "J glitch kills",
+   "case": "lives 0 and phase dying on contact",
+   "ok": true
+  },
+  {
+   "group": "J glitch kills",
+   "case": "still dying after 89 ticks",
+   "ok": true
+  },
+  {
+   "group": "J glitch kills",
+   "case": "gameOver after 90 dying ticks",
+   "ok": true
+  },
+  {
+   "group": "J glitch kills",
+   "case": "no contact at 0.6 rows",
+   "ok": true
+  },
+  {
+   "group": "K discarding",
+   "case": "rows south of glitchY + 2 are discarded, glitchY about -20",
+   "ok": true
+  },
+  {
+   "group": "K discarding",
+   "case": "rows south of glitchY + 2 are discarded, glitchY about -64",
+   "ok": true
+  },
+  {
+   "group": "K discarding",
+   "case": "rows south of glitchY + 2 are discarded, glitchY about -200",
+   "ok": true
+  },
+  {
+   "group": "L distance",
+   "case": "distance follows the northernmost tile and never decreases",
+   "ok": true
+  },
+  {
+   "group": "L distance",
+   "case": "distance is 0 at the start and after a few ticks it is not negative",
+   "ok": true
+  },
+  {
+   "group": "L distance",
+   "case": "bestDistance is at least distance, live",
+   "ok": true
+  }
+ ]
+}

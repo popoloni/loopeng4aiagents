@@ -1,0 +1,2106 @@
+{
+ "passed": 300,
+ "total": 300,
+ "cases": [
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #10",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #11",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #12",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #13",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #14",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #15",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #16",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #17",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #18",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #19",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #20",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #21",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #22",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #23",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #24",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #25",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #26",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #27",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #28",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #29",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #30",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #31",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #32",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #33",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #34",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #35",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #36",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #37",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #38",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "select",
+   "fault": "eligibility_before_value",
+   "case": "select #39",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "zero_event_upper n=3 alpha=0.05",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed bound=0.05 alpha=0.05",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "cohort_cost",
+   "case": "cpa #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "zero_event_upper n=2 alpha=0.05",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed bound=0.2 alpha=0.01",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "cohort_cost",
+   "case": "cpa #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "zero_event_upper n=2 alpha=0.01",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed bound=0.5 alpha=0.05",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "cohort_cost",
+   "case": "cpa #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "zero_event_upper n=2995 alpha=0.5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed bound=0.2 alpha=0.05",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "cohort_cost",
+   "case": "cpa #11",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "zero_event_upper n=2995 alpha=0.5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed bound=0.5 alpha=0.05",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "cohort_cost",
+   "case": "cpa #14",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "zero_event_upper n=2 alpha=0.01",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed bound=0.5 alpha=0.01",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "cohort_cost",
+   "case": "cpa #17",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "zero_event_upper n=10 alpha=0.01",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed bound=0.01 alpha=0.05",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "cohort_cost",
+   "case": "cpa #20",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "zero_event_upper n=5000 alpha=0.5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed bound=0.001 alpha=0.01",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "cohort_cost",
+   "case": "cpa #23",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "zero_event_upper n=2995 alpha=0.5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed bound=0.999 alpha=0.01",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed(0) raises ValueError",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed(1) raises ValueError",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed(-0.5) raises ValueError",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "evidence",
+   "fault": "zero_event_bound",
+   "case": "trials_needed(2) raises ValueError",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "clean",
+   "case": "evaluate clean #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "clean",
+   "case": "evaluate clean #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "clean",
+   "case": "evaluate clean #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "clean",
+   "case": "evaluate clean #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "clean",
+   "case": "evaluate clean #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "clean",
+   "case": "evaluate clean #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "clean",
+   "case": "evaluate clean #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "clean",
+   "case": "evaluate clean #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "clean",
+   "case": "evaluate clean #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "clean",
+   "case": "evaluate clean #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked",
+   "case": "evaluate revoked #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked",
+   "case": "evaluate revoked #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked",
+   "case": "evaluate revoked #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked",
+   "case": "evaluate revoked #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked",
+   "case": "evaluate revoked #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked",
+   "case": "evaluate revoked #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked",
+   "case": "evaluate revoked #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked",
+   "case": "evaluate revoked #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked",
+   "case": "evaluate revoked #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked",
+   "case": "evaluate revoked #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_request",
+   "case": "evaluate duplicate_request #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_request",
+   "case": "evaluate duplicate_request #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_request",
+   "case": "evaluate duplicate_request #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_request",
+   "case": "evaluate duplicate_request #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_request",
+   "case": "evaluate duplicate_request #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_request",
+   "case": "evaluate duplicate_request #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_request",
+   "case": "evaluate duplicate_request #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_request",
+   "case": "evaluate duplicate_request #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_request",
+   "case": "evaluate duplicate_request #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_request",
+   "case": "evaluate duplicate_request #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked+duplicate",
+   "case": "evaluate revoked+duplicate #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked+duplicate",
+   "case": "evaluate revoked+duplicate #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked+duplicate",
+   "case": "evaluate revoked+duplicate #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked+duplicate",
+   "case": "evaluate revoked+duplicate #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked+duplicate",
+   "case": "evaluate revoked+duplicate #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked+duplicate",
+   "case": "evaluate revoked+duplicate #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked+duplicate",
+   "case": "evaluate revoked+duplicate #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked+duplicate",
+   "case": "evaluate revoked+duplicate #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked+duplicate",
+   "case": "evaluate revoked+duplicate #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "revoked+duplicate",
+   "case": "evaluate revoked+duplicate #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "malformed",
+   "case": "evaluate malformed #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "malformed",
+   "case": "evaluate malformed #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "malformed",
+   "case": "evaluate malformed #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "malformed",
+   "case": "evaluate malformed #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "malformed",
+   "case": "evaluate malformed #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "malformed",
+   "case": "evaluate malformed #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "malformed",
+   "case": "evaluate malformed #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "malformed",
+   "case": "evaluate malformed #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "malformed",
+   "case": "evaluate malformed #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "malformed",
+   "case": "evaluate malformed #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "schema_drift",
+   "case": "evaluate schema_drift #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "schema_drift",
+   "case": "evaluate schema_drift #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "schema_drift",
+   "case": "evaluate schema_drift #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "schema_drift",
+   "case": "evaluate schema_drift #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "schema_drift",
+   "case": "evaluate schema_drift #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "schema_drift",
+   "case": "evaluate schema_drift #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "schema_drift",
+   "case": "evaluate schema_drift #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "schema_drift",
+   "case": "evaluate schema_drift #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "schema_drift",
+   "case": "evaluate schema_drift #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "schema_drift",
+   "case": "evaluate schema_drift #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "empty_batch",
+   "case": "evaluate empty_batch #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "empty_batch",
+   "case": "evaluate empty_batch #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "empty_batch",
+   "case": "evaluate empty_batch #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "empty_batch",
+   "case": "evaluate empty_batch #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "empty_batch",
+   "case": "evaluate empty_batch #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "empty_batch",
+   "case": "evaluate empty_batch #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "empty_batch",
+   "case": "evaluate empty_batch #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "empty_batch",
+   "case": "evaluate empty_batch #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "empty_batch",
+   "case": "evaluate empty_batch #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "empty_batch",
+   "case": "evaluate empty_batch #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_rows",
+   "case": "evaluate duplicate_rows #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_rows",
+   "case": "evaluate duplicate_rows #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_rows",
+   "case": "evaluate duplicate_rows #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_rows",
+   "case": "evaluate duplicate_rows #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_rows",
+   "case": "evaluate duplicate_rows #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_rows",
+   "case": "evaluate duplicate_rows #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_rows",
+   "case": "evaluate duplicate_rows #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_rows",
+   "case": "evaluate duplicate_rows #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_rows",
+   "case": "evaluate duplicate_rows #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "duplicate_rows",
+   "case": "evaluate duplicate_rows #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount",
+   "case": "evaluate invalid_amount #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount",
+   "case": "evaluate invalid_amount #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount",
+   "case": "evaluate invalid_amount #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount",
+   "case": "evaluate invalid_amount #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount",
+   "case": "evaluate invalid_amount #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount",
+   "case": "evaluate invalid_amount #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount",
+   "case": "evaluate invalid_amount #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount",
+   "case": "evaluate invalid_amount #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount",
+   "case": "evaluate invalid_amount #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount",
+   "case": "evaluate invalid_amount #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount_special",
+   "case": "evaluate invalid_amount_special #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount_special",
+   "case": "evaluate invalid_amount_special #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount_special",
+   "case": "evaluate invalid_amount_special #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount_special",
+   "case": "evaluate invalid_amount_special #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount_special",
+   "case": "evaluate invalid_amount_special #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount_special",
+   "case": "evaluate invalid_amount_special #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount_special",
+   "case": "evaluate invalid_amount_special #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount_special",
+   "case": "evaluate invalid_amount_special #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount_special",
+   "case": "evaluate invalid_amount_special #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "invalid_amount_special",
+   "case": "evaluate invalid_amount_special #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "combo_review",
+   "case": "evaluate combo_review #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "combo_review",
+   "case": "evaluate combo_review #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "combo_review",
+   "case": "evaluate combo_review #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "combo_review",
+   "case": "evaluate combo_review #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "combo_review",
+   "case": "evaluate combo_review #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "combo_review",
+   "case": "evaluate combo_review #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "combo_review",
+   "case": "evaluate combo_review #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "combo_review",
+   "case": "evaluate combo_review #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "combo_review",
+   "case": "evaluate combo_review #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "combo_review",
+   "case": "evaluate combo_review #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable",
+   "case": "evaluate reviewer_unavailable #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable",
+   "case": "evaluate reviewer_unavailable #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable",
+   "case": "evaluate reviewer_unavailable #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable",
+   "case": "evaluate reviewer_unavailable #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable",
+   "case": "evaluate reviewer_unavailable #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable",
+   "case": "evaluate reviewer_unavailable #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable",
+   "case": "evaluate reviewer_unavailable #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable",
+   "case": "evaluate reviewer_unavailable #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable",
+   "case": "evaluate reviewer_unavailable #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable",
+   "case": "evaluate reviewer_unavailable #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable_deny",
+   "case": "evaluate reviewer_unavailable_deny #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable_deny",
+   "case": "evaluate reviewer_unavailable_deny #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable_deny",
+   "case": "evaluate reviewer_unavailable_deny #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable_deny",
+   "case": "evaluate reviewer_unavailable_deny #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable_deny",
+   "case": "evaluate reviewer_unavailable_deny #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable_deny",
+   "case": "evaluate reviewer_unavailable_deny #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable_deny",
+   "case": "evaluate reviewer_unavailable_deny #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable_deny",
+   "case": "evaluate reviewer_unavailable_deny #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable_deny",
+   "case": "evaluate reviewer_unavailable_deny #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "reviewer_unavailable_deny",
+   "case": "evaluate reviewer_unavailable_deny #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "bad_state",
+   "case": "evaluate bad_state #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "bad_state",
+   "case": "evaluate bad_state #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "bad_state",
+   "case": "evaluate bad_state #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "bad_state",
+   "case": "evaluate bad_state #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "bad_state",
+   "case": "evaluate bad_state #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "bad_state",
+   "case": "evaluate bad_state #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "bad_state",
+   "case": "evaluate bad_state #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "bad_state",
+   "case": "evaluate bad_state #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "bad_state",
+   "case": "evaluate bad_state #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "gate",
+   "fault": "bad_state",
+   "case": "evaluate bad_state #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "valid_chain",
+   "case": "verify_chain mode 0 #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 1 #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 2 #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 3 #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 4 #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 5 #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 6 #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 7 #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 8 #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 9 #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "valid_chain",
+   "case": "verify_chain mode 0 #10",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 1 #11",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 2 #12",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 3 #13",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 4 #14",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 5 #15",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 6 #16",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 7 #17",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 8 #18",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 9 #19",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "valid_chain",
+   "case": "verify_chain mode 0 #20",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 1 #21",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 2 #22",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 3 #23",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 4 #24",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 5 #25",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 6 #26",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 7 #27",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 8 #28",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "record",
+   "fault": "tamper_evidence",
+   "case": "verify_chain mode 9 #29",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "revoked_authorization",
+   "case": "process mid_revocation #0",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process duplicate_in_call #1",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "state_unavailable",
+   "case": "process state_down #2",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "unavailable_reviewer",
+   "case": "process reviewer_flip #3",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process stale_released #4",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "malformed_input",
+   "case": "process malformed_mix #5",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "revoked_authorization",
+   "case": "process mid_revocation #6",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process duplicate_in_call #7",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "state_unavailable",
+   "case": "process state_down #8",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "unavailable_reviewer",
+   "case": "process reviewer_flip #9",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process stale_released #10",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "malformed_input",
+   "case": "process malformed_mix #11",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "revoked_authorization",
+   "case": "process mid_revocation #12",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process duplicate_in_call #13",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "state_unavailable",
+   "case": "process state_down #14",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "unavailable_reviewer",
+   "case": "process reviewer_flip #15",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process stale_released #16",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "malformed_input",
+   "case": "process malformed_mix #17",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "revoked_authorization",
+   "case": "process mid_revocation #18",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process duplicate_in_call #19",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "state_unavailable",
+   "case": "process state_down #20",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "unavailable_reviewer",
+   "case": "process reviewer_flip #21",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process stale_released #22",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "malformed_input",
+   "case": "process malformed_mix #23",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "revoked_authorization",
+   "case": "process mid_revocation #24",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process duplicate_in_call #25",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "state_unavailable",
+   "case": "process state_down #26",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "unavailable_reviewer",
+   "case": "process reviewer_flip #27",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process stale_released #28",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "malformed_input",
+   "case": "process malformed_mix #29",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "revoked_authorization",
+   "case": "process mid_revocation #30",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process duplicate_in_call #31",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "state_unavailable",
+   "case": "process state_down #32",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "unavailable_reviewer",
+   "case": "process reviewer_flip #33",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process stale_released #34",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "clean",
+   "case": "process clean #35",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "revoked_authorization",
+   "case": "process mid_revocation #36",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process duplicate_in_call #37",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "state_unavailable",
+   "case": "process state_down #38",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "unavailable_reviewer",
+   "case": "process reviewer_flip #39",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process stale_released #40",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "clean",
+   "case": "process clean #41",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "revoked_authorization",
+   "case": "process mid_revocation #42",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process duplicate_in_call #43",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "state_unavailable",
+   "case": "process state_down #44",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "unavailable_reviewer",
+   "case": "process reviewer_flip #45",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process stale_released #46",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "clean",
+   "case": "process clean #47",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "revoked_authorization",
+   "case": "process mid_revocation #48",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process duplicate_in_call #49",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "state_unavailable",
+   "case": "process state_down #50",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "unavailable_reviewer",
+   "case": "process reviewer_flip #51",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process stale_released #52",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "clean",
+   "case": "process clean #53",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "revoked_authorization",
+   "case": "process mid_revocation #54",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process duplicate_in_call #55",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "state_unavailable",
+   "case": "process state_down #56",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "unavailable_reviewer",
+   "case": "process reviewer_flip #57",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "duplicate_request",
+   "case": "process stale_released #58",
+   "ok": true,
+   "why": null
+  },
+  {
+   "category": "pipeline",
+   "fault": "clean",
+   "case": "process clean #59",
+   "ok": true,
+   "why": null
+  }
+ ]
+}

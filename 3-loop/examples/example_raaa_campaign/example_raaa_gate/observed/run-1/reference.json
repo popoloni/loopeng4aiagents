@@ -1,0 +1,291 @@
+{
+ "passed": 56,
+ "total": 57,
+ "cases": [
+  {
+   "category": "select",
+   "case": "S1 huge net value, bound above ceiling",
+   "ok": true
+  },
+  {
+   "category": "select",
+   "case": "S2 only ineligible routes -> None",
+   "ok": true
+  },
+  {
+   "category": "select",
+   "case": "S3 negative net value, still chosen if only eligible",
+   "ok": true
+  },
+  {
+   "category": "select",
+   "case": "S4 ceiling=0 admits bound 0 only",
+   "ok": true
+  },
+  {
+   "category": "select",
+   "case": "S5 net rounded to 2 decimals",
+   "ok": true
+  },
+  {
+   "category": "select",
+   "case": "S6 net kept for ineligible routes",
+   "ok": true
+  },
+  {
+   "category": "select",
+   "case": "S8 tie on net and cost: alphabetical",
+   "ok": true
+  },
+  {
+   "category": "select",
+   "case": "S9 eligible list keeps input order",
+   "ok": true
+  },
+  {
+   "category": "select",
+   "case": "S10 missing bound reason mentions bound",
+   "ok": true
+  },
+  {
+   "category": "select",
+   "case": "S11 equal net, lower cost wins",
+   "ok": true
+  },
+  {
+   "category": "evidence",
+   "case": "E1 n=2995 reaches 0.1%",
+   "ok": true
+  },
+  {
+   "category": "evidence",
+   "case": "E2 trials_needed(0.001) = 2995",
+   "ok": true
+  },
+  {
+   "category": "evidence",
+   "case": "E3 trials_needed(0.0001) smallest n",
+   "ok": true
+  },
+  {
+   "category": "evidence",
+   "case": "E4 returns int",
+   "ok": true
+  },
+  {
+   "category": "evidence",
+   "case": "E5 bound 0.999999 -> 1",
+   "ok": true
+  },
+  {
+   "category": "evidence",
+   "case": "E6 alpha parameter in trials_needed",
+   "ok": true
+  },
+  {
+   "category": "evidence",
+   "case": "E7 cpa counts abandoned work",
+   "ok": true
+  },
+  {
+   "category": "evidence",
+   "case": "E8 cpa with floats",
+   "ok": true
+  },
+  {
+   "category": "evidence",
+   "case": "E9 cpa one accepted of many",
+   "ok": true
+  },
+  {
+   "category": "evidence",
+   "case": "E10 invalid bound raises ValueError (nan)",
+   "ok": true
+  },
+  {
+   "category": "evidence",
+   "case": "E11 zero_event_upper never raises for n=0",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G1 clean",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G2 duplicate id far apart in a 60-row batch",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G3 bool amount True",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G4 bool amount False",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G5 float amount 5.0",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G6 nan amount",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G7 inf amount",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G8 None amount",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G9 huge int amount is valid",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G10 schema_version int 2",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G11 schema_version missing -> malformed only",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G12 revoked owner on a malformed batch",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G13 released + revoked + schema drift + empty",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G14 rows is a tuple -> malformed",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G15 row id None -> malformed",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G16 batch_id of released as another type",
+   "ok": false
+  },
+  {
+   "category": "gate",
+   "case": "G17 state None",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G18 state released None",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G19 batch is a str",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G20 exact id compare, trailing space",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G21 negative zero float -0.0",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G22 three duplicates reported once",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G23 non-dict row among valid ones",
+   "ok": true
+  },
+  {
+   "category": "gate",
+   "case": "G24 no mutation of arguments",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R1 hash of a chained record",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R2 hash with non-ascii",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R3 valid chain of 10",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R4 tamper in the middle reports index 4",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R5 deleted record reports the gap",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R6 swapped records",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R7 decision for another candidate, consistent hashes",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R8 candidate only in decide is not a mismatch",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R9 forged hash field",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R10 first record with prev not empty",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R11 record with a missing part is invalid, not a crash",
+   "ok": true
+  },
+  {
+   "category": "record",
+   "case": "R12 verify_chain does not mutate",
+   "ok": true
+  }
+ ]
+}

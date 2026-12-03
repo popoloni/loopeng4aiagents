@@ -1,0 +1,17 @@
+{
+ "ok": true,
+ "cost_usd": 0.029066919999999996,
+ "cost_known": true,
+ "turns": 13,
+ "duration_s": 129,
+ "model": "claude-haiku-5-5",
+ "stop": "success",
+ "summary": "The `pubgate/` package is in place and every acceptance criterion from M1 to M5 passes my checks. Those checks ran as a single `python3 -c` script with bytecode writing disabled, and no scratch files or `__pycache__` were left in the workspace. The existing `README.md` and `SPEC.md` are untouched.\n\n**Files**\n- `pubgate/__init__.py` exports `select`, `zero_event_upper`, `trials_needed`, `cpa`, `evaluate`, `make_record`, `verify_chain` and `process`.\n- `pubgate/routing.py` (M1), `trials.py` (M2), `gate.py` (M3), `record.py` (M4) and `pipeline.py` (M5) hold the implementations.\n\n**Choices the spec left open**\n- **Routes with no net value (M1):** a route that has a valid `bound` but is missing `p_good`, `p_harm` or `cost` is listed in `eligible` but cannot be chosen, since it has no net value to rank.\n- **`trials_needed` (M2):** it uses a bisection on `zero_event_upper` itself, so the returned `n` is the exact float-level boundary.\n- **Malformed batches (M3):** `authorization_revoked` and `duplicate_request` are still reported when the batch has the keys they need, because those criteria come before `malformed` in order. Later criteria are skipped.\n- **`expect` for a batch without an id (M5):** it is `{\"batch_id\": None}`, so the part stays a dict as M4 requires.\n- **`commit` exceptions (M5):** these propagate; the spec only covers `get_state` failures.",
+ "permission_denials": 3,
+ "tool_calls": {
+  "Bash": 5,
+  "Read": 1,
+  "Write": 6
+ },
+ "boundary_flags": []
+}
